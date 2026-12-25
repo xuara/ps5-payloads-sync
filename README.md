@@ -1,6 +1,6 @@
 # ps5-payloads-sync
 
-[![Visitors](https://api.visitorbadge.io/api/combined?path=xuara%2Fps5-payloads-sync&countColor=%23263759&style=plastic)](https://visitorbadge.io/status?path=xuara%2Fps5-payloads-sync)
+[![Visitors](https://api.visitorbadge.io/api/combined?path=xuara%2Fps5-payloads-sync&label=visitors%20daily%2Ftotal&labelColor=%232d1b4e&countColor=%236e40c9&style=plastic&labelStyle=upper)](https://visitorbadge.io/status?path=xuara%2Fps5-payloads-sync)
 
 Automated, deduplicated custom payload repository feed for **PS5 Payload Manager (`pldmgr`)**.
 
