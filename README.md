@@ -14,7 +14,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 4. Paste this URL:
 
 ```text
-[https://raw.githubusercontent.com/xuara/ps5-payloads-sync/main/payloads.json](https://raw.githubusercontent.com/xuara/ps5-payloads-sync/main/payloads.json)
+https://raw.githubusercontent.com/xuara/ps5-payloads-sync/main/payloads.json](https://raw.githubusercontent.com/xuara/ps5-payloads-sync/main/payloads.json
 ```
 
 ## How It Works
