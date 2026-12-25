@@ -28,6 +28,7 @@ MAX_ICON_URI_CHARS = 12_288
 GITHUB_OWNER_RE = re.compile(r"github\.com/([^/]+)/", re.IGNORECASE)
 SCHEME = "https"
 ALLOWED_IMAGE_TYPES = {"image/png", "image/jpeg"}
+REPO_KEY_RE = re.compile(r"^https?://([^/]+)/([^/]+)/([^/?#]+)", re.IGNORECASE)
 
 
 def fetch_response(url: str) -> tuple[bytes, str]:
@@ -130,6 +131,30 @@ def github_owner(payload: dict) -> str | None:
     return None
 
 
+def canonical_repo(payload: dict) -> str:
+    """Return a normalized ``host/owner/repo`` key for a payload.
+
+    Strips ``/releases`` suffixes, ``.git`` extensions, query strings, and
+    fragments so repository links from different catalogs match reliably.
+
+    Args:
+        payload: A payload metadata dictionary.
+
+    Returns:
+        A lowercase ``"host/owner/repo"`` string if matched, otherwise
+        ``""``.
+    """
+    for field in ("source", "url"):
+        val = payload.get(field)
+        if isinstance(val, str):
+            match = REPO_KEY_RE.match(val.strip())
+            if match:
+                host, owner, repo = match.groups()
+                repo = repo.removesuffix(".git")
+                return f"{host}/{owner}/{repo}".lower()
+    return ""
+
+
 def fetch_owner_icon_uri(owner: str) -> str | None:
     """Fetch a GitHub owner avatar as an allowlisted base64 data URI.
 
@@ -202,6 +227,7 @@ def main() -> None:
         norm_url(p.get("source")) for p in official_list if norm_url(p.get("source"))
     }
     official_names = {norm(p.get("name")) for p in official_list if norm(p.get("name"))}
+    official_repos = {canonical_repo(p) for p in official_list if canonical_repo(p)}
 
     filtered = [
         dict(p)
@@ -209,6 +235,7 @@ def main() -> None:
         if norm(p.get("id")) not in official_ids
         and norm_url(p.get("source")) not in official_sources
         and norm(p.get("name")) not in official_names
+        and canonical_repo(p) not in official_repos
     ]
 
     # Keep deterministic ordering so upstream reordering won't cause churn.
