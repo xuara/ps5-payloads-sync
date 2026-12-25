@@ -19,7 +19,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 
 ## How It Works
 
-A scheduled GitHub Actions workflow (`.github/workflows/sync.yaml`) runs `sync.py` every 6 hours at `00:00`, `06:00`, `12:00`, and `18:00` **UTC** (`0 */6 * * *`), and can also be triggered manually via `workflow_dispatch`.
+A scheduled GitHub Actions workflow (`.github/workflows/sync.yaml`) runs `sync.py` 3 times daily at `06:15`, `14:15`, and `23:15` **UTC** (`15 6,14,23 * * *`) to land shortly after Atlas's scheduled rebuilds, and can also be triggered manually via `workflow_dispatch`.
 
 1. **Fetch both catalogs** (stdlib-only, no third-party Python dependencies):
    - Official (excluded): `https://itsplk.github.io/ps5-payloads-mirror/payloads_v2.json`
