@@ -1,6 +1,7 @@
 # ps5-payloads-sync
 
-![Unique Visitors Badge](https://img.shields.io/endpoint?url=https%3A%2F%2Fhits.dwyl.com%2Fxuara%2Fps5-payloads-sync.json%3Fshow%3Dunique&style=for-the-badge&logo=github&logoColor=white&label=Unique%20Visitors&labelColor=2D1B4E&color=6E40C9)
+![Unique Visitors Badge](https://img.shields.io/endpoint?url=https%3A%2F%2Fhits.dwyl.com%2Fxuara%2Fps5-payloads-sync.json%3Fshow%3Dunique&style=plastic&logo=github&logoColor=white&label=Unique%20Visitors&labelColor=2D1B4E&color=6E40C9)
+
 [![Visitors](https://api.visitorbadge.io/api/combined?path=xuara%2Fps5-payloads-sync&label=visitors%20daily%2Ftotal&labelColor=%232d1b4e&countColor=%236e40c9&style=plastic&labelStyle=upper)](https://visitorbadge.io/status?path=xuara%2Fps5-payloads-sync)
 
 Automated, deduplicated custom payload repository feed for **PS5 Payload Manager (`pldmgr`)**.
