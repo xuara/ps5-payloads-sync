@@ -27,7 +27,7 @@ TIMEOUT_SECONDS = 30
 MAX_ICON_URI_CHARS = 12_288
 GITHUB_OWNER_RE = re.compile(r"github\.com/([^/]+)/", re.IGNORECASE)
 SCHEME = "https"
-ALLOWED_IMAGE_TYPES = {"image/png", "image/jpeg", "image/webp", "image/gif"}
+ALLOWED_IMAGE_TYPES = {"image/png", "image/jpeg"}
 
 
 def fetch_response(url: str) -> tuple[bytes, str]:
@@ -171,7 +171,10 @@ def load_existing_icons() -> dict[str, str]:
         return {}
     try:
         data = json.loads(ICONS_PATH.read_text(encoding="utf-8"))
-        return data if isinstance(data, dict) else {}
+        if isinstance(data, dict):
+            icons = data.get("icons")
+            return icons if isinstance(icons, dict) else {}
+        return {}
     except (json.JSONDecodeError, OSError):
         return {}
 
@@ -238,7 +241,8 @@ def main() -> None:
             payload["icon_key"] = key
 
     icons_out = dict(sorted(new_icons.items())) if new_icons else existing_icons
-    icons_text = json.dumps(icons_out, indent=2, ensure_ascii=False) + "\n"
+    icons_payload = {"icons": icons_out}
+    icons_text = json.dumps(icons_payload, indent=2, ensure_ascii=False) + "\n"
     ICONS_PATH.write_text(icons_text, encoding="utf-8")
 
     # Hash icons.json to bust pldmgr's 7-day cache only when icons change.
