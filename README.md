@@ -1,5 +1,7 @@
 # ps5-payloads-sync
 
+[![Visitors](https://api.visitorbadge.io/api/combined?path=xuara%2Fps5-payloads-sync&countColor=%23263759&style=plastic)](https://visitorbadge.io/status?path=xuara%2Fps5-payloads-sync)
+
 Automated, deduplicated custom payload repository feed for **PS5 Payload Manager (`pldmgr`)**.
 
 This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/lucaszhongsj/ps5-payloads-atlas) against the official [`itsPLK/ps5-payloads-mirror`](https://github.com/itsPLK/ps5-payloads-mirror) (`payloads_v2.json`) catalog and publishes only non-duplicate entries to `payloads.json`.
