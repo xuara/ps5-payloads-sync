@@ -1,13 +1,19 @@
+# Syncs the deduplicated PS5 payload catalog and companion author-avatar icons
+# every 6 hours, committing only when generated output files change.
 name: Sync Filtered PS5 Payloads
 
 on:
   schedule:
+    # Run every 6 hours (UTC).
     - cron: "0 */6 * * *"
+  # Allow manual runs from the GitHub Actions tab.
   workflow_dispatch:
 
+# Default to read-only token permissions; grant write access per job below.
 permissions:
   contents: read
 
+# Prevent scheduled and manual runs from racing on pushes to main.
 concurrency:
   group: sync-payloads
   cancel-in-progress: false
@@ -15,27 +21,32 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    # Fail fast if an upstream request stalls.
     timeout-minutes: 5
     permissions:
       contents: write
     env:
+      # Ensure Git initializes with SHA-256 object format to match this repo.
       GIT_DEFAULT_HASH: sha256
     steps:
+      # v7 supports Node.js 24 and native SHA-256 repositories.
       - uses: actions/checkout@v7
 
+      # v7 runs on Node.js 24; Python 3.14 is in full bugfix + security support.
       - uses: actions/setup-python@v7
         with:
           python-version: "3.14"
 
-      - name: Generate payloads.json
+      - name: Generate payloads.json and icons.json
         run: python sync.py
 
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add payloads.json
+          git add payloads.json icons.json
+          # Skip empty commits when upstream catalogs and icons are unchanged.
           if ! git diff --staged --quiet; then
-            git commit -m "Update filtered payloads"
+            git commit -m "Update filtered payloads and icons"
             git push
           fi
