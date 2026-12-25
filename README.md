@@ -19,7 +19,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 
 ## How It Works
 
-A scheduled GitHub Actions workflow (`.github/workflows/sync.yaml`) runs `sync.py` every 6 hours (`0 */6 * * *`) and can also be triggered manually via `workflow_dispatch`.
+A scheduled GitHub Actions workflow (`.github/workflows/sync.yaml`) runs `sync.py` every 6 hours at `00:00`, `06:00`, `12:00`, and `18:00` **UTC** (`0 */6 * * *`), and can also be triggered manually via `workflow_dispatch`.
 
 1. **Fetch both catalogs** (stdlib-only, no third-party Python dependencies):
    - Official (excluded): `https://itsplk.github.io/ps5-payloads-mirror/payloads_v2.json`
@@ -28,6 +28,7 @@ A scheduled GitHub Actions workflow (`.github/workflows/sync.yaml`) runs `sync.p
    - `id`
    - `source` URL (trailing slashes removed)
    - `name`
+   - Canonical repository key (`host/owner/repo`, stripping `/releases` suffixes and `.git`)
 3. **Fetch author icons**: For each remaining GitHub-hosted payload, `sync.py` fetches the repository owner's avatar (`64px` / `48px` / `32px`), validates the image MIME type, encodes it as a `data:` URI under 12,288 characters, and writes a content-hashed map to `icons.json`.
 4. **Commit only on changes**: If `payloads.json` or `icons.json` changes, `github-actions[bot]` commits and pushes the updated files to `main`.
 
