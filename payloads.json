@@ -1,6 +1,6 @@
 {
   "name": "Filtered PS5 Payloads Atlas",
-  "icons_url": "icons.json?v=9da8a49b67fa",
+  "icons_url": "icons.json?v=148d8b536ab7",
   "payloads": [
     {
       "id": "007-first-light-ps5",
@@ -375,6 +375,20 @@
       "category": "Utilities & Tools",
       "checksum": "",
       "last_update": "2026-10-02T08:58:43+08:00"
+    },
+    {
+      "id": "np-fake-signin-2",
+      "name": "np-fake-signin",
+      "filename": "np-fake-signin-2.elf",
+      "url": "https://github.com/earthonion/np-fake-signin/releases/download/v1.5/np-fake-signin-ps5.elf",
+      "source": "https://github.com/earthonion/np-fake-signin",
+      "author": "earthonion",
+      "description": "Sets PSN state to \"signed in\" on PS4/PS5",
+      "version": "v1.5",
+      "category": "Utilities & Tools",
+      "checksum": "6033b233b5b8441f4a4271b20333e58251f8c58d8dc4fd4ec557cfc9ce0ba15b",
+      "last_update": "2026-12-25T10:41:53+08:00",
+      "icon_key": "09e832353501effcb061d07854ac5d4b4919774390e16883abaadba8177dad87"
     },
     {
       "id": "nuvio-ps5",
@@ -932,6 +946,20 @@
       "checksum": "2ef04b0bc8fc1932b29da1a53336c40ed0a3f6a945a0746bef2e5dde52149701",
       "last_update": "2026-06-18T22:24:15+08:00",
       "icon_key": "cf53562e7f6a4917c8ed7bcecde26e3f06a32335210aa1677a76602a2a529593"
+    },
+    {
+      "id": "vicehud-native",
+      "name": "ViceHUD-Native",
+      "filename": "vicehud-native.elf",
+      "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.10.1/ViceHUD-Native.elf",
+      "source": "https://github.com/vyouweiyou/vicehud-native",
+      "author": "vyouweiyou",
+      "description": "",
+      "version": "v0.10.1",
+      "category": "Utilities & Tools",
+      "checksum": "a915c7846c54f8b2a30d18a9b2404e88c5a559e0abe5c33371939aaefb136904",
+      "last_update": "2026-12-26T16:46:01+08:00",
+      "icon_key": "6423f257261af0dc3d128aed41294144493ff03ae8347774f3a1205ce8793158"
     },
     {
       "id": "vicetuner",
