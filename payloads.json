@@ -1,6 +1,6 @@
 {
   "name": "Filtered PS5 Payloads Atlas",
-  "icons_url": "icons.json?v=148d8b536ab7",
+  "icons_url": "icons.json?v=ad271aa33695",
   "payloads": [
     {
       "id": "007-first-light-ps5",
@@ -214,14 +214,14 @@
       "id": "haul",
       "name": "Haul",
       "filename": "haul.elf",
-      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.4.2/haul.elf",
+      "url": "https://github.com/Dang3rZone/Haul/releases/download/v2.4.3/haul.elf",
       "source": "https://github.com/dang3rzone/haul",
       "author": "dang3rzone",
       "description": "PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely between internal storage, M.2 and USB, back them up to your PC, clean up leftovers and remove languages you don't use. brewology forum: dang3rzone",
-      "version": "v2.4.2",
+      "version": "v2.4.3",
       "category": "Utilities & Tools",
-      "checksum": "8967258fd0b5dccecc8c16126179a649dfe43e7bca6ebc948f5978b6bc7b7b61",
-      "last_update": "2026-12-22T20:45:18+08:00",
+      "checksum": "d3664dd79c0c3e074773dc01134643a77c9242068b7a01e8d1cd4b0813125bea",
+      "last_update": "2026-12-27T03:08:37+08:00",
       "icon_key": "1d74cfdc4965bb72a0db8965279eb234323360106b45bcf38d38e1b2e9de9ca6"
     },
     {
@@ -586,6 +586,20 @@
       "icon_key": "e740b7b3fd86cde576896403edf6508e89664366b707bd806f04a306fd446f2e"
     },
     {
+      "id": "ps5-dualsense-overlay",
+      "name": "ps5-dualsense-overlay",
+      "filename": "ps5-dualsense-overlay-v1.0.1.elf",
+      "url": "https://github.com/erickdavestech/ps5-dualsense-overlay/releases/download/v1.0.1/ps5-dualsense-overlay-v1.0.1.elf",
+      "source": "https://github.com/erickdavestech/ps5-dualsense-overlay",
+      "author": "erickdavestech",
+      "description": "On-screen DualSense controller overlay for a PS5 running homebrew. GPL-3.0 derivative of Common FPS for PS5.",
+      "version": "v1.0.1",
+      "category": "Utilities & Tools",
+      "checksum": "3790c590088b275a8d803c7c46394af6c7e0d8ede2546c0507a05a246fbf9747",
+      "last_update": "2026-10-04T22:53:02+08:00",
+      "icon_key": "1938b44f8652407c21616391c2ff39cf8ae9c58220d79bf23f8dba2a293c4739"
+    },
+    {
       "id": "ps5-fan-control",
       "name": "ps5-fan-control",
       "filename": "ps5-fan-control-v0.3.elf",
@@ -881,14 +895,14 @@
       "id": "recompstore",
       "name": "RecompStore",
       "filename": "recompstore-installer.elf",
-      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.1/RecompStore-Installer.elf",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.2/RecompStore-Installer.elf",
       "source": "https://github.com/elripalda/recompstore",
       "author": "elripalda",
       "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
-      "version": "v4.0.1",
+      "version": "v4.0.2",
       "category": "Utilities & Tools",
-      "checksum": "d08a3375eff2996525dc0ab89a21bee605d479c640d9a3780998a91d995c9a09",
-      "last_update": "2026-12-26T18:31:07+08:00",
+      "checksum": "51e4b18cd0f1de0cb9466484c1254b73b4070dca1866a7e36338632ddf006756",
+      "last_update": "2026-12-27T02:57:12+08:00",
       "icon_key": "86d377a494f101ed587a02cd751b5cc8465105fc60df6ea8f3807a06c6e81981"
     },
     {
@@ -951,14 +965,14 @@
       "id": "vicehud-native",
       "name": "ViceHUD-Native",
       "filename": "vicehud-native.elf",
-      "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.10.1/ViceHUD-Native.elf",
+      "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.10.2/ViceHUD-Native.elf",
       "source": "https://github.com/vyouweiyou/vicehud-native",
       "author": "vyouweiyou",
       "description": "",
-      "version": "v0.10.1",
+      "version": "v0.10.2",
       "category": "Utilities & Tools",
-      "checksum": "a915c7846c54f8b2a30d18a9b2404e88c5a559e0abe5c33371939aaefb136904",
-      "last_update": "2026-12-26T16:46:01+08:00",
+      "checksum": "ca346b84bd9d5f490cb7e515d4b31972a08e6f2b0173ce22e5185c6ff378cd6f",
+      "last_update": "2026-12-26T21:25:24+08:00",
       "icon_key": "6423f257261af0dc3d128aed41294144493ff03ae8347774f3a1205ce8793158"
     },
     {
