@@ -4,9 +4,9 @@ name: Sync Filtered PS5 Payloads
 
 on:
   schedule:
-    # Runs ~15 to 30 min after Atlas's 3 daily scheduled rebuilds (UTC).
-    # In EST (UTC-5): 1:15 AM, 9:15 AM, and 6:15 PM.
-    - cron: "15 6,14,23 * * *"
+    # Runs 22 min after Atlas's 4 daily scheduled rebuilds (15 */6 * * * UTC).
+    # UTC: 00:37, 06:37, 12:37, and 18:37.
+    - cron: "37 */6 * * *"
   # Allow manual runs from the GitHub Actions tab.
   workflow_dispatch:
 
