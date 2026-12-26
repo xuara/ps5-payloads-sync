@@ -1,6 +1,6 @@
 {
   "name": "Filtered PS5 Payloads Atlas",
-  "icons_url": "icons.json?v=a3155080916b",
+  "icons_url": "icons.json?v=9da8a49b67fa",
   "payloads": [
     {
       "id": "007-first-light-ps5",
@@ -641,6 +641,20 @@
       "last_update": "2026-10-28T08:13:46+08:00"
     },
     {
+      "id": "ps5-litejb",
+      "name": "PS5-LiteJB",
+      "filename": "ps5_litejb_v1.0.3.elf",
+      "url": "https://github.com/Edigax/PS5-LiteJB/releases/download/v1.0.3/PS5_LiteJB_v1.0.3.elf",
+      "source": "https://github.com/edigax/ps5-litejb",
+      "author": "edigax",
+      "description": "100% Offline PS5 homescreen WebKit autoloader (3.00–13.60) with Wobkot Relapse, Poops fallback & Payload Manager",
+      "version": "v1.0.3",
+      "category": "Utilities & Tools",
+      "checksum": "b58684ee7e72b81f8da25c0c2ed80276c3f07bfab84722df306085463e48b302",
+      "last_update": "2026-12-10T22:34:18+08:00",
+      "icon_key": "67e24c79fc5656f8218631cd329536be142ee58394fd07074104440915afca30"
+    },
+    {
       "id": "lz4-compression-for-ps5",
       "name": "PS5-LZ4-Compression",
       "filename": "lz4-compression.elf",
@@ -656,15 +670,15 @@
     {
       "id": "ps5-patchdl",
       "name": "ps5-patchdl",
-      "filename": "patchdl_0.3.18.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
+      "filename": "patchdl_0.3.19.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "version": "v0.3.18",
+      "version": "v0.3.19",
       "category": "Utilities & Tools",
-      "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
-      "last_update": "2026-12-21T16:52:09+08:00",
+      "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
+      "last_update": "2026-12-26T16:32:30+08:00",
       "icon_key": "e734e9b7b148f7d26915374bdcc3eb6df7e3496ad9937c1427f727f5045e76f5"
     },
     {
@@ -853,14 +867,14 @@
       "id": "recompstore",
       "name": "RecompStore",
       "filename": "recompstore-installer.elf",
-      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.0/RecompStore-Installer.elf",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.1/RecompStore-Installer.elf",
       "source": "https://github.com/elripalda/recompstore",
       "author": "elripalda",
       "description": "RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, emulators, apps and tools from the console. Bring your own disc.",
-      "version": "v4.0.0",
+      "version": "v4.0.1",
       "category": "Utilities & Tools",
-      "checksum": "303147da8ba5483538c870b206cfe0bf4cb0c82974a5afc88e630f614cd42745",
-      "last_update": "2026-12-23T13:37:09+08:00",
+      "checksum": "d08a3375eff2996525dc0ab89a21bee605d479c640d9a3780998a91d995c9a09",
+      "last_update": "2026-12-26T18:31:07+08:00",
       "icon_key": "86d377a494f101ed587a02cd751b5cc8465105fc60df6ea8f3807a06c6e81981"
     },
     {
@@ -918,20 +932,6 @@
       "checksum": "2ef04b0bc8fc1932b29da1a53336c40ed0a3f6a945a0746bef2e5dde52149701",
       "last_update": "2026-06-18T22:24:15+08:00",
       "icon_key": "cf53562e7f6a4917c8ed7bcecde26e3f06a32335210aa1677a76602a2a529593"
-    },
-    {
-      "id": "vicehud-native",
-      "name": "ViceHUD-Native",
-      "filename": "vicehud-native_v1.1.42.elf",
-      "url": "https://github.com/a872617/ViceHUD-Native/releases/download/v1.1.42/ViceHUD-Native_v1.1.42.elf",
-      "source": "https://github.com/a872617/vicehud-native",
-      "author": "a872617",
-      "description": "PS5 GTA VI 字幕与 HUD 增强插件（业务本体 vyouweiyou，优化修改 鱼加面）",
-      "version": "v1.1.42",
-      "category": "Utilities & Tools",
-      "checksum": "a53c6b90c7ec7ec57cb2dafa00437aa0f0c63331fb95424591534f9506b948bf",
-      "last_update": "2026-12-24T13:03:31+08:00",
-      "icon_key": "c40d0cfa7c080bf1ff4e6ed79a1c03397d343aea891976e8afcfd71fe0576352"
     },
     {
       "id": "vicetuner",
