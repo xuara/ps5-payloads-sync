@@ -1,6 +1,6 @@
 {
   "name": "Filtered PS5 Payloads Atlas",
-  "icons_url": "icons.json?v=ad271aa33695",
+  "icons_url": "icons.json?v=dcef3b279fc5",
   "payloads": [
     {
       "id": "007-first-light-ps5",
@@ -432,6 +432,20 @@
       "icon_key": "84d53d9f2787aeb027aab193eab0cfdf1b779ae9e6958015df7e38af0a0dd3f9"
     },
     {
+      "id": "playtime",
+      "name": "PlayTime",
+      "filename": "playtime-v1.0.0.elf",
+      "url": "https://github.com/ghost1372/PlayTime/releases/download/v1.0.0/PlayTime-v1.0.0.elf",
+      "source": "https://github.com/ghost1372/playtime",
+      "author": "ghost1372",
+      "description": "A PS5 ELF payload that serves a web page listing every installed game, shows how long each one has been played, and lets you edit the play time.",
+      "version": "v1.0.0",
+      "category": "Utilities & Tools",
+      "checksum": "69cc6df2296c9a1fe5f9099700f362e99ca56c5da38496c0b27ceab2beb4d4d5",
+      "last_update": "2026-10-24T03:59:18+08:00",
+      "icon_key": "2ab93cf343327dfbe0eba46ef52300d054ac0543bf99169479acaf13cf9f827a"
+    },
+    {
       "id": "plinux5-ng",
       "name": "pLinux5-NG",
       "filename": "plinux5-ng.elf",
@@ -463,14 +477,14 @@
       "id": "prosperomgr",
       "name": "ProsperoMgr",
       "filename": "prosperomgr.elf",
-      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
+      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
       "source": "https://github.com/notmaj0r/prosperomgr",
       "author": "notmaj0r",
       "description": "All-In-One manager for your PS5!",
-      "version": "v1.2.1",
+      "version": "v1.2.2",
       "category": "Utilities & Tools",
-      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
-      "last_update": "2026-11-15T15:24:29+08:00",
+      "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
+      "last_update": "2026-12-27T09:55:56+08:00",
       "icon_key": "09efa0b622e1c09c04cc04f9feb0392c2889feb9bdac5e286fbd75b41dc22390"
     },
     {
@@ -738,6 +752,20 @@
       "icon_key": "7074e130f966a22ec3bacd45af5531b567158a11d27d4570d5bf583e456871b8"
     },
     {
+      "id": "ps5-spotify-card",
+      "name": "ps5-spotify-card",
+      "filename": "spotify-card.elf",
+      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.4.0/spotify-card.elf",
+      "source": "https://github.com/maksio2019/ps5-spotify-card",
+      "author": "maksio2019",
+      "description": "Spotify in the PS5's own music card on jailbroken consoles, no PSN needed",
+      "version": "v0.4.0",
+      "category": "Utilities & Tools",
+      "checksum": "8f55bf3e5eda71441d3e4f150fad01ead0f256076b6a7d9a05b4f751af5814be",
+      "last_update": "2026-12-27T06:07:05+08:00",
+      "icon_key": "f1e6d0311fbc21c763574fdc30139efc0059fca67cddc301e7cb4049c79223cd"
+    },
+    {
       "id": "ps5-syslang",
       "name": "ps5-syslang",
       "filename": "syslang-zh-hans-v0.3.elf",
@@ -978,15 +1006,15 @@
     {
       "id": "vicetuner",
       "name": "ViceTuner",
-      "filename": "vicetuner_v2.4.3b.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
+      "filename": "vicetuner_v2.4.4.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
       "source": "https://github.com/hsgod/vicetuner",
       "author": "HSgod",
       "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "version": "v2.4.3b",
+      "version": "v2.4.4",
       "category": "Utilities & Tools",
-      "checksum": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8",
-      "last_update": "2026-12-26T00:11:05+08:00",
+      "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
+      "last_update": "2026-12-27T07:55:09+08:00",
       "icon_key": "fde5511a68999b0d8e29ca635809bd22eefa6b357841fe403df47ca28e3e7726"
     },
     {
@@ -1029,7 +1057,7 @@
       "category": "Utilities & Tools",
       "checksum": "6ab006d92685e1ef67f9984549a5d4e8df24f6f59b2452e77c2737be6ed7df5a",
       "last_update": "2026-10-18T23:39:55+08:00",
-      "icon_key": "ed37b2d8abe0b1c41737fbbc6e9be5b8e79615ebfcd8e288cfbddfd332de9991"
+      "icon_key": "365065268a6e93b0ce3656d4e5e5269ce85096de0588dc7c37dd3f86a7fa2293"
     },
     {
       "id": "yetanothercontrollerenabler",
@@ -1058,6 +1086,20 @@
       "checksum": "b8b663587daa186e5978f724abe1f8bb3120bcedfd76b61c417c1fd59dbf990e",
       "last_update": "2026-12-14T14:58:48+08:00",
       "icon_key": "8c4ead1860c78376da156a773cf5290500cce90d6cbdbb99f07bd6ffa4f35d61"
+    },
+    {
+      "id": "ytune",
+      "name": "YTune",
+      "filename": "ytune-app.elf",
+      "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.2.0/ytune-app.elf",
+      "source": "https://github.com/tonitsu-oss/ytune",
+      "author": "tonitsu-oss",
+      "description": "Best way to use youtube music almost natively on your Ps5",
+      "version": "v0.2.0",
+      "category": "Utilities & Tools",
+      "checksum": "9e895679b2d53d9f42d0d7d7cc449d2ed745bf6732964e17a442bdaf9a4ef958",
+      "last_update": "2026-12-26T22:54:37+08:00",
+      "icon_key": "d4a0f82d74f9064fd20e6b222924912b07eb6dfd76f8f1da1df49876f7af1182"
     },
     {
       "id": "zsshd",
