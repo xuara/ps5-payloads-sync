@@ -1,6 +1,6 @@
 {
   "name": "Filtered PS5 Payloads Atlas",
-  "icons_url": "icons.json?v=dcef3b279fc5",
+  "icons_url": "icons.json?v=afaa23e65eed",
   "payloads": [
     {
       "id": "007-first-light-ps5",
@@ -265,6 +265,20 @@
       "checksum": "26419aa77b22c177b42032fb0af2c139823c4918ae046395e5a7eb50ee4ac0c6",
       "last_update": "2026-10-17T17:16:57+08:00",
       "icon_key": "86b721d52bfd80df3886a4951fa039a090ba9d1b62c583ec323d040515d43be9"
+    },
+    {
+      "id": "kacpers-ps5-account-activator",
+      "name": "Kacpers-PS5-Account-Activator",
+      "filename": "aio-activator.elf",
+      "url": "https://github.com/KacperFR/Kacpers-PS5-Account-Activator/releases/download/v2.1.2-14.23/AIO-Activator.elf",
+      "source": "https://github.com/kacperfr/kacpers-ps5-account-activator",
+      "author": "kacperfr",
+      "description": "All-in-one offline PS5 Account Activator & NP Fake Sign-in payload for firmware 14.00-14.42 (14.23 tested)",
+      "version": "v2.1.2-14.23",
+      "category": "Utilities & Tools",
+      "checksum": "f0a87e40486e33ef23d738438dc7771081821278bab6807c142d036d42d4dee7",
+      "last_update": "2026-12-24T21:59:17+08:00",
+      "icon_key": "f0fb2147c7c85ae898e6ecc8f032bdbe3272a71cf0e69abbe04e64d6f72ccff4"
     },
     {
       "id": "keepawake",
@@ -993,14 +1007,14 @@
       "id": "vicehud-native",
       "name": "ViceHUD-Native",
       "filename": "vicehud-native.elf",
-      "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.10.2/ViceHUD-Native.elf",
+      "url": "https://github.com/vyouweiyou/ViceHUD-Native/releases/download/v0.11.0/ViceHUD-Native.elf",
       "source": "https://github.com/vyouweiyou/vicehud-native",
       "author": "vyouweiyou",
       "description": "",
-      "version": "v0.10.2",
+      "version": "v0.11.0",
       "category": "Utilities & Tools",
-      "checksum": "ca346b84bd9d5f490cb7e515d4b31972a08e6f2b0173ce22e5185c6ff378cd6f",
-      "last_update": "2026-12-26T21:25:24+08:00",
+      "checksum": "cee540a3340dfa8939417c774c70e7ebd11ac52e719839575e2a2dea6a736c70",
+      "last_update": "2026-12-27T15:35:46+08:00",
       "icon_key": "6423f257261af0dc3d128aed41294144493ff03ae8347774f3a1205ce8793158"
     },
     {
@@ -1091,14 +1105,14 @@
       "id": "ytune",
       "name": "YTune",
       "filename": "ytune-app.elf",
-      "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.2.0/ytune-app.elf",
+      "url": "https://github.com/Tonitsu-oss/YTune/releases/download/v0.3.2/ytune-app.elf",
       "source": "https://github.com/tonitsu-oss/ytune",
       "author": "tonitsu-oss",
       "description": "Best way to use youtube music almost natively on your Ps5",
-      "version": "v0.2.0",
+      "version": "v0.3.2",
       "category": "Utilities & Tools",
-      "checksum": "9e895679b2d53d9f42d0d7d7cc449d2ed745bf6732964e17a442bdaf9a4ef958",
-      "last_update": "2026-12-26T22:54:37+08:00",
+      "checksum": "c901c58d0c9e8e3e403ce3439af546969589b1afb9e26a7dd0f351ec6a026064",
+      "last_update": "2026-12-27T20:37:18+08:00",
       "icon_key": "d4a0f82d74f9064fd20e6b222924912b07eb6dfd76f8f1da1df49876f7af1182"
     },
     {
