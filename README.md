@@ -24,7 +24,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 ## Payloads
 
 <!-- STATS_START -->
-**113 payloads**: Categories: Utilities & Tools 99, Networking & Servers 9, Loaders 3, System & Jailbreak 2.
+**114 payloads**: Categories: Utilities & Tools 100, Networking & Servers 9, Loaders 3, System & Jailbreak 2.
 <!-- STATS_END -->
 
 <!-- PAYLOADS_START -->
@@ -70,6 +70,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 | [earthonion/np-fake-signin](https://github.com/earthonion/np-fake-signin) | `v1.5` | Utilities & Tools | Sets PSN state to "signed in" on PS4/PS5 | `2026-12-25` |
 | [theghostonline1/nuvio-ps5](https://github.com/theghostonline1/nuvio-ps5) | `v1.9.2` | Utilities & Tools | Nuvio as a PS5 app, with a native 4K HDR player built for the console's own video hardware. | `2026-12-28` |
 | [diegobarbosaa/omnipad-ps5](https://github.com/diegobarbosaa/omnipad-ps5) | `v1.0.4-hotfix1` | Utilities & Tools | Universal controller engine & Web Dashboard for PlayStation 5 (FW 7.00 - 13.60) | `2026-10-06` |
+| [marcelorsdd/openpsapp](https://github.com/marcelorsdd/openpsapp) | `v0.3.6` | Utilities & Tools | PS5 homebrew: trophy and playtime tracker for jailbroken consoles, PlayStation App style, with a Media-tab... | `2026-12-30` |
 | [0xz3n0x/orangehud](https://github.com/0xz3n0x/orangehud) | `v1.2.0` | Utilities & Tools | MangoHud-style in-game performance HUD for jailbroken PlayStation 5 consoles. | `2026-12-07` |
 | [michele-m-media/pizza-hen](https://github.com/michele-m-media/pizza-hen) | `v2.00` | System & Jailbreak | - | `2026-08-25` |
 | [ghost1372/playtime](https://github.com/ghost1372/playtime) | `v1.0.0` | Utilities & Tools | A PS5 ELF payload that serves a web page listing every installed game, shows how long each one has been pla... | `2026-10-24` |
@@ -94,7 +95,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 | [theghostonline1/ps5-game-updater](https://github.com/theghostonline1/ps5-game-updater) | `v1.1.2` | Utilities & Tools | Update your installed PS5 games in a few taps, on the console. Finds the newest official update for each ga... | `2026-12-12` |
 | [phynix88/ps5-hass-payload](https://github.com/phynix88/ps5-hass-payload) | `v0.4.2` | Utilities & Tools | PS5 payload (jailbroken consoles) that connects the console to Home Assistant: state, apps with covers, lau... | `2026-11-07` |
 | [junmoxiaoqiu/ps5-heatline](https://github.com/junmoxiaoqiu/ps5-heatline) | `v0.1.1` | Utilities & Tools | Live hardware and game-performance monitor for jailbroken PS5: temperatures, fan, power, clocks, CPU/RAM/st... | `2026-11-19` |
-| [heydemoura/ps5-hltb](https://github.com/heydemoura/ps5-hltb) | `v0.2.0` | Utilities & Tools | PS5 native home-screen HowLongToBeat Main Story completion times | `2026-10-18` |
+| [heydemoura/ps5-hltb](https://github.com/heydemoura/ps5-hltb) | `v0.3.0` | Utilities & Tools | PS5 native home-screen HowLongToBeat Main Story completion times | `2026-12-30` |
 | [natkokrasevac/ps5-hltb](https://github.com/natkokrasevac/ps5-hltb) | `v1.3.1` | Utilities & Tools | A PS5 ELF payload that tracks and edits console play time, displays interactive stats, and automatically sy... | `2026-12-06` |
 | [erickdavestech/ps5-hud-dualsense-overlay](https://github.com/erickdavestech/ps5-hud-dualsense-overlay) | `v1.0.0` | Utilities & Tools | PS5 HUD and DualSense Controller Overlay: on-screen performance HUD and DualSense controller overlay for PS... | `2026-10-05` |
 | [edigax/ps5-litejb](https://github.com/edigax/ps5-litejb) | `v1.0.3` | Utilities & Tools | 100% Offline PS5 homescreen WebKit autoloader (3.00–13.60) with Wobkot Relapse, Poops fallback & Payload Ma... | `2026-12-10` |
@@ -110,7 +111,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 | [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager) | `v0.7.8` | Utilities & Tools | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-12-12` |
 | [gowithme-club/ps5-playtime-tracker](https://github.com/gowithme-club/ps5-playtime-tracker) | `v1.6.1` | Utilities & Tools | PS5 playtime and trophy tracker for jailbroken consoles: hours played, sessions and trophies in PS5 and PS4... | `2026-12-23` |
 | [marice/ps5-signal](https://github.com/marice/ps5-signal) | `v0.2.1` | Networking & Servers | PS5 background payload that plays beep tunes and LED colour patterns for homebrew, through a small HTTP API... | `2026-10-20` |
-| [maksio2019/ps5-spotify-card](https://github.com/maksio2019/ps5-spotify-card) | `v0.6.3` | Utilities & Tools | Spotify in the PS5's own music card on jailbroken consoles, no PSN needed | `2026-12-30` |
+| [maksio2019/ps5-spotify-card](https://github.com/maksio2019/ps5-spotify-card) | `v0.7.0` | Utilities & Tools | Spotify in the PS5's own music card on jailbroken consoles, no PSN needed | `2026-12-30` |
 | [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang) | `v0.3` | Utilities & Tools | PS5 payload for switching the ShellUI system language. | `2026-10-19` |
 | [xvvulcanvx/ps5-tabshifter](https://github.com/xvvulcanvx/ps5-tabshifter) | `v1.4.0` | Utilities & Tools | Standalone PS5 on-console payload to move apps between Games/Media tabs and hide offline PSN bloatware (Uni... | `2026-11-13` |
 | [holdmysocks/ps5-tailscale](https://github.com/holdmysocks/ps5-tailscale) | `v0.7.6` | Networking & Servers | Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play and stream to it with Moo... | `2026-12-03` |

@@ -1,6 +1,6 @@
 {
   "name": "Filtered PS5 Payloads Atlas",
-  "icons_url": "icons.json?v=43299648a3a2",
+  "icons_url": "icons.json?v=d092641fe36a",
   "payloads": [
     {
       "id": "007-first-light-ps5",
@@ -560,6 +560,20 @@
       "icon_key": "929b65f2f4a2ec5f6f80fcb6fdded53a26cc4505d60a5aafbefaecedb18f0205"
     },
     {
+      "id": "openpsapp",
+      "name": "OpenPSApp",
+      "filename": "openpsapp.elf",
+      "url": "https://github.com/marcelorsdd/OpenPSApp/releases/download/v0.3.6/openpsapp.elf",
+      "source": "https://github.com/marcelorsdd/openpsapp",
+      "author": "marcelorsdd",
+      "description": "PS5 homebrew: trophy and playtime tracker for jailbroken consoles, PlayStation App style, with a Media-tab tile. Follow your profile from your phone at openpsapp.com",
+      "version": "v0.3.6",
+      "category": "Utilities & Tools",
+      "checksum": "44914a8bb79b8e083eccad4b2ed43bbb3d79a311cb6cfc95583f922cb10f78ac",
+      "last_update": "2026-12-30T12:38:32+08:00",
+      "icon_key": "b01a31c9d5b77f5f948aaa6d09d0f151177c17762d9e7185366f287ddc887d8d"
+    },
+    {
       "id": "orangehud",
       "name": "orangehud",
       "filename": "orangehud.elf",
@@ -899,14 +913,14 @@
       "id": "ps5-hltb",
       "name": "ps5-hltb",
       "filename": "hltb.elf",
-      "url": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.2.0/hltb.elf",
+      "url": "https://github.com/heydemoura/ps5-hltb/releases/download/v0.3.0/hltb.elf",
       "source": "https://github.com/heydemoura/ps5-hltb",
       "author": "heydemoura",
       "description": "PS5 native home-screen HowLongToBeat Main Story completion times",
-      "version": "v0.2.0",
+      "version": "v0.3.0",
       "category": "Utilities & Tools",
-      "checksum": "198d92545f24219448e98e7dbece5264a4927b6d4349e4b0fcdaed1957a0f44d",
-      "last_update": "2026-10-18T02:09:11+08:00",
+      "checksum": "42130381e5e9c82c2a924bf8b819810f9cd10c750b65d778b20951ff1ae30264",
+      "last_update": "2026-12-30T09:40:43+08:00",
       "icon_key": "211d1ac888840d6a490767119ff744d02bd85069ce41dc50b51c09b0b62cfcee"
     },
     {
@@ -1123,14 +1137,14 @@
       "id": "ps5-spotify-card",
       "name": "ps5-spotify-card",
       "filename": "spotify-card.elf",
-      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.6.3/spotify-card.elf",
+      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.7.0/spotify-card.elf",
       "source": "https://github.com/maksio2019/ps5-spotify-card",
       "author": "maksio2019",
       "description": "Spotify in the PS5's own music card on jailbroken consoles, no PSN needed",
-      "version": "v0.6.3",
+      "version": "v0.7.0",
       "category": "Utilities & Tools",
-      "checksum": "1043a1e7cc259de00e858bb0a519cb29c6f8d666296dc1625911f4047fd39961",
-      "last_update": "2026-12-30T00:49:46+08:00",
+      "checksum": "c53e50432af235c8fd55d45d5ec7052d68867748881302fbf30243d3a40f94e7",
+      "last_update": "2026-12-30T10:13:52+08:00",
       "icon_key": "95e2111091118a4f7eadfc851fa1b77edf32df573f81be77733a43cb0b07e1a4"
     },
     {
