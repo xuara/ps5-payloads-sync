@@ -1,5 +1,5 @@
-# Syncs the deduplicated PS5 payload catalog and companion author-avatar icons
-# every 6 hours, committing only when generated output files change.
+# Syncs the deduplicated PS5 payload catalog, companion author-avatar icons,
+# and README payload table every 6 hours, committing only when files change.
 name: Sync Filtered PS5 Payloads
 
 on:
@@ -38,16 +38,16 @@ jobs:
         with:
           python-version: "3.14"
 
-      - name: Generate payloads.json and icons.json
+      - name: Generate payloads.json, icons.json, and README.md
         run: python sync.py
 
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add payloads.json icons.json
-          # Skip empty commits when upstream catalogs and icons are unchanged.
+          git add payloads.json icons.json README.md
+          # Skip empty commits when generated files are unchanged.
           if ! git diff --staged --quiet; then
-            git commit -m "Update filtered payloads and icons"
+            git commit -m "Update filtered payloads, icons, and README"
             git push
           fi

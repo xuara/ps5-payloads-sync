@@ -21,6 +21,132 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
    https://raw.githubusercontent.com/xuara/ps5-payloads-sync/main/payloads.json
    ```
 
+## Payloads
+
+<!-- STATS_START -->
+**113 payloads**: Categories: Utilities & Tools 99, Networking & Servers 9, Loaders 3, System & Jailbreak 2.
+<!-- STATS_END -->
+
+<!-- PAYLOADS_START -->
+| Source | Version | Category | Description | Updated |
+| --- | --- | --- | --- | --- |
+| [theghostonline1/007-first-light-ps5](https://github.com/theghostonline1/007-first-light-ps5) | `v0.4.2` | Utilities & Tools | 007 First Light online on a jailbroken PS5, with the whole backend inside the payload. No PC needed. | `2026-12-28` |
+| [elmonomalva0/any-pad-ps5](https://codeberg.org/elmonomalva0/any-pad-ps5) | `v0.9.5-beta` | Utilities & Tools | Free your PS5 from the DualSense | `2026-10-15` |
+| [blitzaceking-ux/anyace-ps5](https://github.com/blitzaceking-ux/anyace-ps5) | `v0.9.3-beta` | Utilities & Tools | Any controller on a jailbroken PS5: DualShock 4, Xbox, Switch Pro, 8BitDo, 2.4G dongles and any Bluetooth/U... | `2026-11-17` |
+| [porhe911/app-title](https://github.com/porhe911/app-title) | `v0.2.17` | Utilities & Tools | Standalone PS5 ELF payload for game and application title IDs, configurable placement and colours, and a Me... | `2026-11-26` |
+| [tsuramatsu1/apr-emu-updater](https://github.com/tsuramatsu1/apr-emu-updater) | `v2.0.6` | Utilities & Tools | PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console. | `2026-08-29` |
+| [itsblurf/bfplayer](https://github.com/itsblurf/bfplayer) | `v0.1.0-alpha.44` | Utilities & Tools | A PS5 media and video player that also functions as a complete media library, with support for subtitles, m... | `2026-07-31` |
+| [xxd3v3l0p3rxx/blackwiresmb](https://github.com/xxd3v3l0p3rxx/blackwiresmb) | `v0.3.0-beta.3` | Utilities & Tools | PS5 - PC SMB share. | `2026-10-29` |
+| [jpemendonca/bluebird](https://github.com/jpemendonca/bluebird) | `v1.0.0` | Utilities & Tools | Bluetooth audio for your PS5, simple and light. Plug a USB adapter, pair your speaker or headphones, and play. | `2026-11-13` |
+| [0xz3n0x/bluev](https://github.com/0xz3n0x/bluev) | `v0.5.0` | Utilities & Tools | Bluetooth audio for PS5: stream the console's sound to Bluetooth speakers and headphones | `2026-11-10` |
+| [miladrtx/breeze](https://github.com/miladrtx/breeze) | `v1.9.2` | Utilities & Tools | Custom fan curve for the PS5: a payload with a web panel and a home screen app. Live CPU and GPU temps, 24-... | `2026-12-25` |
+| [ramalhoboss/browserps5](https://github.com/ramalhoboss/browserps5) | `v1.0.0-rc17` | Utilities & Tools | A real, full web browser for the PS5: a port of current WebKit with the JavaScript JIT, drawn on the consol... | `2026-11-19` |
+| [grimmtroll2285-dot/callione](https://github.com/grimmtroll2285-dot/callione) | `v2.0.5` | Utilities & Tools | 🎮 One PS5. One dashboard. System FPKGs, Kraken & ShadowMount — together in CALLiONE. By SirenaGoloviy. | `2026-12-16` |
+| [stonedmodder/chronicloader-ps5-payload](https://github.com/stonedmodder/chronicloader-ps5-payload) | `0.1` | Loaders | Payload Updater & autoload.txt manager | `2026-04-08` |
+| [b4ckd0orl/davinci-core](https://github.com/b4ckd0orl/davinci-core) | `v1.0.1` | Utilities & Tools | DAVVINCI-CORE-PS5-payload | `2026-11-30` |
+| [x-f1reball-x/dualsense-turbo](https://github.com/x-f1reball-x/dualsense-turbo) | `1.0.0` | Utilities & Tools | Turbo and macros for the real DualSense on jailbroken PS5, configured from a web page. | `2026-11-06` |
+| [x-f1reball-x/elf-launcher](https://github.com/x-f1reball-x/elf-launcher) | `v2.1.8` | Utilities & Tools | Home screen and browser ELF payload launcher for a jailbroken PS5. | `2026-12-25` |
+| [gronedwaffel/etahen-11.00-13.60](https://github.com/gronedwaffel/etahen-11.00-13.60) | `v2.5B-14x-experimental.1` | System & Jailbreak | Unofficial etaHEN 2.5B unified PS5 11.00-13.60 port: Toolbox, plugins and PS4/PS5 FPS. Original etaHEN by L... | `2026-12-21` |
+| [reallesiedd/fileden](https://github.com/reallesiedd/fileden) | `v0.0.2` | Utilities & Tools | File manager for jailbroken PS5: browse, copy, move, ZIP / 7z / RAR, game icons and a web UI, with PS5 syst... | `2026-12-26` |
+| [rawalakshay/fps-monitor-panel](https://github.com/rawalakshay/fps-monitor-panel) | `v1.0.0` | Utilities & Tools | - | `2026-11-11` |
+| [ruinelson/ftpsrv-streamextract](https://github.com/ruinelson/ftpsrv-streamextract) | `1.0.1` | Networking & Servers | A simple FTP server for jailbroken PS4s and PS5s | `2026-10-21` |
+| [earthonion/garlic-worker](https://github.com/earthonion/garlic-worker) | `v1.7.15` | Utilities & Tools | Help decrypt, encrypt, and resign PS4/PS5 saves | `2026-12-28` |
+| [ps5-payload-dev/gdbsrv](https://github.com/ps5-payload-dev/gdbsrv) | `v0.9` | Networking & Servers | A simple GDB server for jailbroken PS4s and PS5s | `2026-08-03` |
+| [kh-mitya/ghostcontrol-8bitdo](https://github.com/kh-mitya/ghostcontrol-8bitdo) | `v0.8.1` | Utilities & Tools | Xbox controllers on a jailbroken PS5 via the 8BitDo USB Adapter 2 or by wire, as virtual DualSense pads. Li... | `2026-12-29` |
+| [mixiaodiao/gta6-voice-loader](https://github.com/mixiaodiao/gta6-voice-loader) | `v0.9.26.1214.2` | Loaders | PS5 中文语音加载器 v0.9.26.1214.2：支持警讯/主角/其他语音独立开关，含源码、ELF、构建与 pack 工具。4.00–13.60 指定固件实验适配，详见兼容性说明。不含游戏或配音素材。 | `2026-12-14` |
+| [dang3rzone/haul](https://github.com/dang3rzone/haul) | `v2.4.3` | Utilities & Tools | PS5 game storage and file manager for jailbroken consoles. See every game on every drive, move them safely... | `2026-12-27` |
+| [x-f1reball-x/hearbridge-ps5](https://github.com/x-f1reball-x/hearbridge-ps5) | `v1.5.3` | Utilities & Tools | Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5 | `2026-12-25` |
+| [disco-trooper/hush](https://github.com/disco-trooper/hush) | `v1.1.1` | Utilities & Tools | Turns off the PlayStation 5's continuous recent-gameplay recording. With nothing encoded, there is nothing... | `2026-11-04` |
+| [stupiditytries/kabuki-ps5](https://github.com/stupiditytries/kabuki-ps5) | `v0.2.0-rc.1` | Utilities & Tools | Kabuki: a native ShellUI control-centre overlay for the PS5 that homebrew can add tiles to | `2026-10-17` |
+| [kacperfr/kacpers-ps5-account-activator](https://github.com/kacperfr/kacpers-ps5-account-activator) | `v2.2.0-14.xx` | Utilities & Tools | All-in-one offline PS5 Account Activator & NP Fake Sign-in payload for firmware 14.00-14.42 (14.23 tested) | `2026-12-28` |
+| [mortyzip/keepawake](https://github.com/mortyzip/keepawake) | `v1.5.0` | Utilities & Tools | - | `2026-10-10` |
+| [quer3q/kraken-mount](https://github.com/quer3q/kraken-mount) | `v0.6.4` | Utilities & Tools | Minimalist PS5/PS4 game mounter and Library manager | `2026-12-27` |
+| [aydencharles/kylin-core-release](https://github.com/aydencharles/kylin-core-release) | `v2.0.0-community-lite` | Utilities & Tools | kylin-core-release | `2026-10-01` |
+| [lilpez/lpz-framegen](https://github.com/lilpez/lpz-framegen) | `v2.0` | Utilities & Tools | Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling! | `2026-12-16` |
+| [seregonwar/memdbg](https://github.com/seregonwar/memdbg) | `nightly-20261112-g6e31144` | Utilities & Tools | MemDBG is a high-performance memory debugging and inspection suite designed for PlayStation 4 and PlayStati... | `2026-11-13` |
+| [itsjokerzz/nexhen](https://github.com/itsjokerzz/nexhen) | `v1.50` | Utilities & Tools | A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source pro... | `2026-12-25` |
+| [zerodayofficial/noupdate](https://github.com/zerodayofficial/noupdate) | `v1.0.0` | Utilities & Tools | - | `2026-11-21` |
+| [earthonion/np-fake-signin](https://git.etawen.dev/earthonion/np-fake-signin) | `v1.4` | Utilities & Tools | - | `2026-10-02` |
+| [earthonion/np-fake-signin](https://github.com/earthonion/np-fake-signin) | `v1.5` | Utilities & Tools | Sets PSN state to "signed in" on PS4/PS5 | `2026-12-25` |
+| [theghostonline1/nuvio-ps5](https://github.com/theghostonline1/nuvio-ps5) | `v1.9.2` | Utilities & Tools | Nuvio as a PS5 app, with a native 4K HDR player built for the console's own video hardware. | `2026-12-28` |
+| [diegobarbosaa/omnipad-ps5](https://github.com/diegobarbosaa/omnipad-ps5) | `v1.0.4-hotfix1` | Utilities & Tools | Universal controller engine & Web Dashboard for PlayStation 5 (FW 7.00 - 13.60) | `2026-10-06` |
+| [0xz3n0x/orangehud](https://github.com/0xz3n0x/orangehud) | `v1.2.0` | Utilities & Tools | MangoHud-style in-game performance HUD for jailbroken PlayStation 5 consoles. | `2026-12-07` |
+| [michele-m-media/pizza-hen](https://github.com/michele-m-media/pizza-hen) | `v2.00` | System & Jailbreak | - | `2026-08-25` |
+| [ghost1372/playtime](https://github.com/ghost1372/playtime) | `v1.0.0` | Utilities & Tools | A PS5 ELF payload that serves a web page listing every installed game, shows how long each one has been pla... | `2026-10-24` |
+| [plabs5/plinux5-ng](https://github.com/plabs5/plinux5-ng) | `v0.1.0` | Utilities & Tools | PS5 Linux for high FW's (8.xx, 9.xx, 10.xx, 11.xx, 12.xx, 13.xx) | `2026-10-14` |
+| [itsblurf/poords4](https://github.com/itsblurf/poords4) | `v0.3.0` | Utilities & Tools | Use a wireless DualShock 4 in native PS5 games on jailbroken consoles. | `2026-12-20` |
+| [notmaj0r/prosperomgr](https://github.com/notmaj0r/prosperomgr) | `v1.2.2` | Utilities & Tools | All-In-One manager for your PS5! | `2026-12-27` |
+| [darkatek7/prosperosunshine](https://github.com/darkatek7/prosperosunshine) | `v1.0.0` | Utilities & Tools | Native Sunshine-compatible Moonlight game-stream host for the PS5 | `2026-12-30` |
+| [mounirhero/ps-play](https://github.com/mounirhero/ps-play) | `2.1` | Utilities & Tools | - | `2026-08-15` |
+| [eladharels/ps5-60fps](https://github.com/eladharels/ps5-60fps) | `v1.0.0` | Utilities & Tools | - | `2026-10-16` |
+| [mangoscango/ps5-account-tools](https://github.com/mangoscango/ps5-account-tools) | `v1.3` | Utilities & Tools | - | `2026-12-19` |
+| [rodri0x/ps5-airplay](https://github.com/rodri0x/ps5-airplay) | `v0.1.2` | Utilities & Tools | AirPlay screen-mirroring receiver for jailbroken PS5: mirror an iPhone, iPad or Mac to your TV with sound,... | `2026-10-14` |
+| [owendswang/ps5-aria2](https://github.com/owendswang/ps5-aria2) | `v1.37.0-3` | Utilities & Tools | aria2 for PS5 | `2026-10-05` |
+| [consolecenterstudio/ps5-backup-center](https://github.com/consolecenterstudio/ps5-backup-center) | `v3.3.0` | Utilities & Tools | Back up, compare and sync PS5 games, saves, apps and DLC between two PS5s, USB drives, a NAS, and Switch /... | `2026-12-05` |
+| [xxbneutzernamexx/ps5-cleanup](https://github.com/xxbneutzernamexx/ps5-cleanup) | `v1.9` | Utilities & Tools | Clean up a jailbroken PS5 like new, no reinstall. | `2026-12-24` |
+| [coru182/ps5-control-hub](https://github.com/coru182/ps5-control-hub) | `v0.26` | Utilities & Tools | Mouse and keyboard support for unsupported PS5 games | `2026-12-13` |
+| [iziman127/ps5-dualsense-deadzone](https://github.com/iziman127/ps5-dualsense-deadzone) | `v0.1` | Utilities & Tools | Deadzone filter for a drifting DualSense on a jailbroken PS5 | `2026-10-14` |
+| [erickdavestech/ps5-dualsense-overlay](https://github.com/erickdavestech/ps5-dualsense-overlay) | `v1.0.1` | Utilities & Tools | On-screen DualSense controller overlay for a PS5 running homebrew. GPL-3.0 derivative of Common FPS for PS5. | `2026-10-04` |
+| [owendswang/ps5-fan-control](https://github.com/owendswang/ps5-fan-control) | `v0.3` | Utilities & Tools | Small PS5 daemon keeps applying fan temperature threshold. | `2026-08-09` |
+| [swordpdf/ps5-fgng](https://github.com/swordpdf/ps5-fgng) | `v1.0.0` | Utilities & Tools | FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set f... | `2026-12-20` |
+| [juma-sayeh/ps5-file-explorer](https://github.com/juma-sayeh/ps5-file-explorer) | `v0.2.1` | Utilities & Tools | Browser-based PS5 file explorer payload | `2026-06-19` |
+| [gcoding97/ps5-game-compressor](https://github.com/gcoding97/ps5-game-compressor) | `v1.1.1` | Utilities & Tools | Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games | `2026-10-02` |
+| [theghostonline1/ps5-game-updater](https://github.com/theghostonline1/ps5-game-updater) | `v1.1.2` | Utilities & Tools | Update your installed PS5 games in a few taps, on the console. Finds the newest official update for each ga... | `2026-12-12` |
+| [phynix88/ps5-hass-payload](https://github.com/phynix88/ps5-hass-payload) | `v0.4.2` | Utilities & Tools | PS5 payload (jailbroken consoles) that connects the console to Home Assistant: state, apps with covers, lau... | `2026-11-07` |
+| [junmoxiaoqiu/ps5-heatline](https://github.com/junmoxiaoqiu/ps5-heatline) | `v0.1.1` | Utilities & Tools | Live hardware and game-performance monitor for jailbroken PS5: temperatures, fan, power, clocks, CPU/RAM/st... | `2026-11-19` |
+| [heydemoura/ps5-hltb](https://github.com/heydemoura/ps5-hltb) | `v0.2.0` | Utilities & Tools | PS5 native home-screen HowLongToBeat Main Story completion times | `2026-10-18` |
+| [natkokrasevac/ps5-hltb](https://github.com/natkokrasevac/ps5-hltb) | `v1.3.1` | Utilities & Tools | A PS5 ELF payload that tracks and edits console play time, displays interactive stats, and automatically sy... | `2026-12-06` |
+| [erickdavestech/ps5-hud-dualsense-overlay](https://github.com/erickdavestech/ps5-hud-dualsense-overlay) | `v1.0.0` | Utilities & Tools | PS5 HUD and DualSense Controller Overlay: on-screen performance HUD and DualSense controller overlay for PS... | `2026-10-05` |
+| [edigax/ps5-litejb](https://github.com/edigax/ps5-litejb) | `v1.0.3` | Utilities & Tools | 100% Offline PS5 homescreen WebKit autoloader (3.00–13.60) with Wobkot Relapse, Poops fallback & Payload Ma... | `2026-12-10` |
+| [theghostonline1/ps5-lz4-compression](https://github.com/theghostonline1/ps5-lz4-compression) | `v1.6.6` | Utilities & Tools | Shrink PS5 games on the console itself with LZ4 asset packs and .ffpfsc compression. | `2026-12-28` |
+| [darkatek7/ps5-mcp](https://github.com/darkatek7/ps5-mcp) | `v0.5.0` | Utilities & Tools | Let Claude (or any MCP client) see a jailbroken PS5's screen and press its buttons: virtual-controller payl... | `2026-12-25` |
+| [yahballon/ps5-media-gallery-payload](https://github.com/yahballon/ps5-media-gallery-payload) | `v0.1.3` | Utilities & Tools | Your PS5 Screenshots & Clips Browse your console's captured moments, organized by game. | `2026-10-14` |
+| [strongt1me/ps5-medic-ui-tool](https://github.com/strongt1me/ps5-medic-ui-tool) | `v0.7.1` | Utilities & Tools | PS5 Medic: check-up, plain-language diagnosis and safe repair for jailbroken PS5 consoles | `2026-12-25` |
+| [heydemoura/ps5-memcard](https://github.com/heydemoura/ps5-memcard) | `v0.6.0` | Utilities & Tools | PS5 payload that mirrors every save to a USB drive under /memcard and imports them into any profile from a... | `2026-12-29` |
+| [eladharels/ps5-netdis](https://github.com/eladharels/ps5-netdis) | `v1.0.0` | Utilities & Tools | - | `2026-10-16` |
+| [abcde6543/ps5-ntfs-browser](https://github.com/abcde6543/ps5-ntfs-browser) | `v1.4.0` | Utilities & Tools | PS5-NTFS-BROWSER | `2026-11-23` |
+| [knutwurst/ps5-patchdl](https://github.com/knutwurst/ps5-patchdl) | `v0.3.20` | Utilities & Tools | Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest up... | `2026-12-28` |
+| [itsplk/ps5-payload-manager](https://github.com/itsplk/ps5-payload-manager) | `v0.6.7` | Utilities & Tools | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-12-29` |
+| [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager) | `v0.7.8` | Utilities & Tools | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-12-12` |
+| [gowithme-club/ps5-playtime-tracker](https://github.com/gowithme-club/ps5-playtime-tracker) | `v1.6.1` | Utilities & Tools | PS5 playtime and trophy tracker for jailbroken consoles: hours played, sessions and trophies in PS5 and PS4... | `2026-12-23` |
+| [marice/ps5-signal](https://github.com/marice/ps5-signal) | `v0.2.1` | Networking & Servers | PS5 background payload that plays beep tunes and LED colour patterns for homebrew, through a small HTTP API... | `2026-10-20` |
+| [maksio2019/ps5-spotify-card](https://github.com/maksio2019/ps5-spotify-card) | `v0.6.3` | Utilities & Tools | Spotify in the PS5's own music card on jailbroken consoles, no PSN needed | `2026-12-30` |
+| [owendswang/ps5-syslang](https://github.com/owendswang/ps5-syslang) | `v0.3` | Utilities & Tools | PS5 payload for switching the ShellUI system language. | `2026-10-19` |
+| [xvvulcanvx/ps5-tabshifter](https://github.com/xvvulcanvx/ps5-tabshifter) | `v1.4.0` | Utilities & Tools | Standalone PS5 on-console payload to move apps between Games/Media tabs and hide offline PSN bloatware (Uni... | `2026-11-13` |
+| [holdmysocks/ps5-tailscale](https://github.com/holdmysocks/ps5-tailscale) | `v0.7.6` | Networking & Servers | Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play and stream to it with Moo... | `2026-12-03` |
+| [neokuze/ps5-tailscale](https://github.com/neokuze/ps5-tailscale) | `1.0.0` | Networking & Servers | Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play | `2026-10-10` |
+| [blaze414/ps5-theme](https://github.com/blaze414/ps5-theme) | `v2.05` | Utilities & Tools | Custom home-screen themes for jailbroken PS5 consoles (etaHEN plugin or standalone payload): backgrounds, i... | `2026-12-17` |
+| [jlozde/ps5-thermal-doctor](https://github.com/jlozde/ps5-thermal-doctor) | `v0.2.3` | Utilities & Tools | - | `2026-11-08` |
+| [tiancheng91/ps5-unicontroller](https://github.com/tiancheng91/ps5-unicontroller) | `v0.2.0` | Utilities & Tools | Universal Controller Support for PS5 | `2026-11-22` |
+| [windystrife/ps5-vicefx](https://github.com/windystrife/ps5-vicefx) | `v1.1.2` | Utilities & Tools | ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg) | `2026-12-24` |
+| [techsociology/ps5_appcache_remove](https://github.com/techsociology/ps5_appcache_remove) | `v1.0.1` | Utilities & Tools | A PS5 payload that wipes WebKit browser cache, cookies, appcache, localstorage, and resource-load-statistic... | `2026-12-23` |
+| [griches/ps5_devtools](https://github.com/griches/ps5_devtools) | `v0.1.0` | Utilities & Tools | Crash reports and memory graphs for homebrew on a jailbroken PS5: a resident payload that records every cra... | `2026-10-14` |
+| [junleb/ps5console](https://github.com/junleb/ps5console) | `6.5.1` | Networking & Servers | PS5 Console 一体化 PS5 本地控制中心，将游戏挂载、存档管理、USB 手柄兼容、FTP、风扇温控和 ELF 管理整合到一个 Payload 与 Web UI 中。 当前项目用于已具备 Payload... | `2026-08-31` |
+| [tojala1998/ps5diag](https://github.com/tojala1998/ps5diag) | `v1.0.1` | Utilities & Tools | Read-only PlayStation 5 hardware diagnostics, live system monitoring, and DxDiag-style reporting for jailbr... | `2026-10-25` |
+| [lazyboy6791/ps5homescreenmanager](https://github.com/lazyboy6791/ps5homescreenmanager) | `v2.5` | Utilities & Tools | It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile... | `2026-12-24` |
+| [atreus04-gg/ps5tailscale](https://github.com/atreus04-gg/ps5tailscale) | `v1.0.3-beta` | Networking & Servers | PS5 instance of tailscale | `2026-10-08` |
+| [chongchonghaoman/psstats](https://github.com/chongchonghaoman/psstats) | `v0.3.1-rc8` | Utilities & Tools | PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStatio... | `2026-12-17` |
+| [armanate/rdr2-60fps-runtime-patcher](https://github.com/armanate/rdr2-60fps-runtime-patcher) | `v2.0` | Utilities & Tools | Unlocks 60 FPS in Red Dead Redemption 2 (PS4, v1.32) on a jailbroken PS5. | `2026-10-11` |
+| [elripalda/recompstore](https://github.com/elripalda/recompstore) | `v4.0.3` | Utilities & Tools | RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, em... | `2026-12-28` |
+| [earthonion/remoteplay_unlock](https://github.com/earthonion/remoteplay_unlock) | `latest-testing` | Utilities & Tools | - | `2026-11-02` |
+| [muhammad939/shadowripper](https://github.com/muhammad939/shadowripper) | `v1.0.3` | Utilities & Tools | A PS5 homebrew ELF payload to rip game discs and installed titles to an exFAT USB drive with SHA-256 verifi... | `2026-12-07` |
+| [abhi245y/spotless](https://github.com/abhi245y/spotless) | `v0.2.0-beta` | Utilities & Tools | Your music. Your console. No PSN required. Independent Spotify integration research for PS5. | `2026-10-20` |
+| [natkokrasevac/store-autoloader](https://github.com/natkokrasevac/store-autoloader) | `v0.9.1` | Loaders | - | `2026-12-28` |
+| [icepuente/tailscale-ps5](https://github.com/icepuente/tailscale-ps5) | `v0.1.0` | Networking & Servers | Tailscale on a jailbroken PS5: a native tsnet node via a patched Go runtime, plus elfldr over your tailnet | `2026-11-04` |
+| [bizkut/unrar-ps5](https://github.com/bizkut/unrar-ps5) | `v1.4.0` | Utilities & Tools | PS5 UnRAR payload for extracting homebrew archives | `2026-06-18` |
+| [vyouweiyou/vicehud-native](https://github.com/vyouweiyou/vicehud-native) | `v0.13.0` | Utilities & Tools | Offline PS5 native 4K HUD & supplementary subtitles for GTA VI: Police Radio, NPC (bar/overhead), Radio DJ... | `2026-12-29` |
+| [hsgod/vicetuner](https://github.com/hsgod/vicetuner) | `v2.4.4` | Utilities & Tools | Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever be... | `2026-12-27` |
+| [hsgod/welcomehub](https://github.com/hsgod/welcomehub) | `v2.0.3` | Utilities & Tools | Enable Welcome Hub [10.00-13.60] on jailbroken PS5 [.elf] | `2026-12-16` |
+| [owendswang/wfm-7zip-helper](https://github.com/owendswang/wfm-7zip-helper) | `v26.06-1` | Utilities & Tools | A separate extraction helper based on 7zip for PS5 Web File Manager. | `2026-12-23` |
+| [epinorr/y2jb-update-blocker](https://github.com/epinorr/y2jb-update-blocker) | `v1.0.2` | Utilities & Tools | A PlayStation 5 payload for blocking YouTube update metadata | `2026-10-18` |
+| [megacadedev/yetanothercontrollerenabler](https://github.com/megacadedev/yetanothercontrollerenabler) | `v0.0.1` | Utilities & Tools | YetAnotherControllerEnabler is a homebrew payload for a PS5. It lets a controller from another console play... | `2026-10-04` |
+| [mastershivnath007/ytps5-sponsorblock](https://github.com/mastershivnath007/ytps5-sponsorblock) | `v1.4.0` | Utilities & Tools | YouTube ad blocker + SponsorBlock for the official PS5 video app (jailbroken FW 8.20). One ELF via Payload... | `2026-12-14` |
+| [tonitsu-oss/ytune](https://github.com/tonitsu-oss/ytune) | `v0.3.3` | Utilities & Tools | Best way to use youtube music on your Ps5 | `2026-12-27` |
+| [jinxcase000/zsshd](https://github.com/jinxcase000/zsshd) | `v0.8.1` | Networking & Servers | Minimal PS5 SSH server payload: root shell, built-in commands, scripting/automation, post-quantum KEX | `2026-11-07` |
+<!-- PAYLOADS_END -->
+
+`Source` links to the upstream repository; `Updated` is that release's publish date.
+
 ## How It Works
 
 A scheduled GitHub Actions workflow (`.github/workflows/sync.yaml`) runs `sync.py` 4 times daily at 00:37, 06:37, 12:37, and 18:37 **UTC** (`37 */6 * * *`) to land 22 minutes after Atlas's scheduled rebuilds, and can also be triggered manually via `workflow_dispatch`.
@@ -34,16 +160,16 @@ A scheduled GitHub Actions workflow (`.github/workflows/sync.yaml`) runs `sync.p
    - `name`
    - Canonical repository key (`host/owner/repo`, stripping `/releases` suffixes and `.git`)
 3. **Fetch author icons**: For each remaining GitHub-hosted payload, `sync.py` fetches the repository owner's avatar (`64px` / `48px` / `32px`), validates the image MIME type, encodes it as a `data:` URI under 12,288 characters, and writes a content-hashed map to `icons.json`.
-4. **Commit only on changes**: If `payloads.json` or `icons.json` changes, `github-actions[bot]` commits and pushes the updated files to `main`.
+4. **Commit only on changes**: If `payloads.json`, `icons.json`, or `README.md` changes, `github-actions[bot]` commits and pushes the updated files to `main`.
 
 ## Repository Files
 
-| File                          | Purpose                                                                                                                 |
-| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| `sync.py`                     | Fetches both JSON feeds, deduplicates entries, builds author-avatar icons, and writes `payloads.json` and `icons.json`. |
-| `payloads.json`               | Generated catalog consumed by `pldmgr` (includes a content-hashed `icons_url`).                                         |
-| `icons.json`                  | Generated map of SHA-256 icon hashes to base64 image `data:` URIs.                                                      |
-| `.github/workflows/sync.yaml` | Scheduled GitHub Actions workflow (`ubuntu-latest`, Python `3.14`, Node.js 24 actions).                                 |
+| File                          | Purpose                                                                                                                                                    |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `sync.py`                     | Fetches both JSON feeds, deduplicates entries, builds author-avatar icons, and writes `payloads.json`, `icons.json`, and the payload table in `README.md`. |
+| `payloads.json`               | Generated catalog consumed by `pldmgr` (includes a content-hashed `icons_url`).                                                                            |
+| `icons.json`                  | Generated map of SHA-256 icon hashes to base64 image `data:` URIs.                                                                                         |
+| `.github/workflows/sync.yaml` | Scheduled GitHub Actions workflow (`ubuntu-latest`, Python `3.14`, Node.js 24 actions).                                                                    |
 
 ## Notes & Caveats
 

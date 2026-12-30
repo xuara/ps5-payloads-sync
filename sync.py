@@ -1,10 +1,11 @@
-"""Build a deduplicated pldmgr payload catalog and companion icons.json.
+"""Build a deduplicated pldmgr payload catalog, icons.json, and README table.
 
 This module fetches the PS5 Payloads Atlas catalog, excludes entries that
 already exist in the official itsPLK/ps5-payloads-mirror v2 catalog, fetches
-GitHub owner avatars for remaining entries as inline data URIs, and writes
+GitHub owner avatars for remaining entries as inline data URIs, writes
 ``payloads.json`` and ``icons.json`` with deterministic ordering and a
-content-hashed ``icons_url`` query parameter to bust client caches.
+content-hashed ``icons_url`` query parameter to bust client caches, and updates
+the generated payload list in ``README.md``.
 """
 
 import base64
@@ -14,6 +15,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
+from collections import Counter
 from pathlib import Path
 
 OFFICIAL_URL = "https://itsplk.github.io/ps5-payloads-mirror/payloads_v2.json"
@@ -21,6 +23,12 @@ ATLAS_URL = "https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json"
 
 OUTPUT_PATH = Path("payloads.json")
 ICONS_PATH = Path("icons.json")
+README_PATH = Path("README.md")
+STATS_START = "<!-- STATS_START -->"
+STATS_END = "<!-- STATS_END -->"
+PAYLOADS_START = "<!-- PAYLOADS_START -->"
+PAYLOADS_END = "<!-- PAYLOADS_END -->"
+DESCRIPTION_LIMIT = 110
 USER_AGENT = "ps5-payloads-sync/1.0"
 TIMEOUT_SECONDS = 30
 # pldmgr rejects icon data URIs >= 12,288 characters for WebKit compatibility.
@@ -204,6 +212,132 @@ def load_existing_icons() -> dict[str, str]:
         return {}
 
 
+def _replace_readme_block(content: str, start: str, end: str, body: str) -> str:
+    """Replace content between HTML comment markers while keeping the markers.
+
+    Args:
+        content: Full existing ``README.md`` text.
+        start: Opening HTML comment marker.
+        end: Closing HTML comment marker.
+        body: Replacement Markdown text placed between the markers.
+
+    Returns:
+        Updated README text with the marker block replaced.
+
+    Raises:
+        ValueError: If either marker is missing from ``content``.
+    """
+    if start not in content or end not in content:
+        raise ValueError(f"Missing README markers: {start} / {end}")
+    pattern = f"{re.escape(start)}.*?{re.escape(end)}"
+    return re.sub(
+        pattern,
+        lambda _: f"{start}\n{body}\n{end}",
+        content,
+        count=1,
+        flags=re.DOTALL,
+    )
+
+
+def _format_repo_link(payload: dict) -> str:
+    """Format a payload's ``source`` URL as a short Markdown link.
+
+    Args:
+        payload: A payload metadata dictionary.
+
+    Returns:
+        A Markdown link such as ``[owner/repo](url)``, or ``"-"`` if empty.
+    """
+    for field in ("source", "url"):
+        val = payload.get(field)
+        if isinstance(val, str) and val.strip():
+            cleaned = val.strip().rstrip("/")
+            match = REPO_KEY_RE.match(cleaned)
+            if match:
+                _, owner, repo = match.groups()
+                repo = repo.removesuffix(".git")
+                return f"[{owner}/{repo}]({cleaned})"
+            return f"[{cleaned}]({cleaned})"
+    return "-"
+
+
+def build_readme_stats(payloads: list[dict]) -> str:
+    """Build the summary count and category breakdown line for ``README.md``.
+
+    Args:
+        payloads: Filtered payload entry dictionaries.
+
+    Returns:
+        Single-line Markdown summary of total count and categories.
+    """
+    counts = Counter((p.get("category") or "Uncategorized").strip() for p in payloads)
+    ordered = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0].lower()))
+    categories = ", ".join(f"{name} {count}" for name, count in ordered)
+    return f"**{len(payloads)} payloads**: Categories: {categories}."
+
+
+def build_readme_table(payloads: list[dict]) -> str:
+    """Build the Markdown table of included payloads for ``README.md``.
+
+    Args:
+        payloads: Filtered payload entry dictionaries sorted for output.
+
+    Returns:
+        Complete Markdown table string.
+    """
+    lines = [
+        "| Source | Version | Category | Description | Updated |",
+        "| --- | --- | --- | --- | --- |",
+    ]
+    for item in payloads:
+        source = _format_repo_link(item)
+        version_raw = str(item.get("version") or "").strip()
+        version = f"`{version_raw}`" if version_raw else "-"
+        category = str(item.get("category") or "-").strip() or "-"
+        desc_raw = " ".join(str(item.get("description") or "").split())
+        desc_raw = desc_raw.replace("|", "\\|")
+        if len(desc_raw) > DESCRIPTION_LIMIT:
+            desc_raw = f"{desc_raw[: DESCRIPTION_LIMIT - 3].rstrip()}..."
+        desc = desc_raw or "-"
+        updated_raw = str(item.get("last_update") or "").strip()
+        updated = f"`{updated_raw.split('T')[0]}`" if updated_raw else "-"
+        lines.append(f"| {source} | {version} | {category} | {desc} | {updated} |")
+    return "\n".join(lines)
+
+
+def update_readme(payloads: list[dict]) -> bool:
+    """Update the dynamic payload stats and table sections in ``README.md``.
+
+    Args:
+        payloads: Filtered payload entry dictionaries written to
+            ``payloads.json``.
+
+    Returns:
+        ``True`` if ``README.md`` was modified on disk, otherwise ``False``.
+
+    Raises:
+        FileNotFoundError: If ``README_PATH`` does not exist.
+        ValueError: If required HTML comment markers are missing.
+    """
+    original = README_PATH.read_text(encoding="utf-8")
+    updated = _replace_readme_block(
+        original,
+        STATS_START,
+        STATS_END,
+        build_readme_stats(payloads),
+    )
+    updated = _replace_readme_block(
+        updated,
+        PAYLOADS_START,
+        PAYLOADS_END,
+        build_readme_table(payloads),
+    )
+    if updated == original:
+        return False
+    README_PATH.write_text(updated, encoding="utf-8")
+    return True
+
+
 def main() -> None:
     """Fetch catalogs, deduplicate, attach author icons, and write outputs.
 
@@ -284,12 +418,14 @@ def main() -> None:
         encoding="utf-8",
     )
 
+    readme_updated = update_readme(filtered)
     with_icons = sum(1 for p in filtered if p.get("icon_key"))
     removed = len(atlas_list) - len(filtered)
     print(
         f"Synced: official={len(official_list)}, atlas={len(atlas_list)}, "
         f"kept={len(filtered)}, removed={removed}, "
-        f"icons={len(icons_out)} ({with_icons}/{len(filtered)} payloads)"
+        f"icons={len(icons_out)} ({with_icons}/{len(filtered)} payloads), "
+        f"readme_updated={readme_updated}"
     )
 
 
