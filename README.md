@@ -24,7 +24,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 ## Payloads
 
 <!-- STATS_START -->
-**117 payloads**: Categories: Utilities & Tools 103, Networking & Servers 9, Loaders 3, System & Jailbreak 2.
+**118 payloads**: Categories: Utilities & Tools 103, Networking & Servers 9, Loaders 3, System & Jailbreak 3.
 <!-- STATS_END -->
 
 <!-- PAYLOADS_START -->
@@ -62,7 +62,8 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 | [stupiditytries/kabuki-ps5](https://github.com/stupiditytries/kabuki-ps5) | `v0.2.0-rc.1` | Utilities & Tools | Kabuki: a native ShellUI control-centre overlay for the PS5 that homebrew can add tiles to | `2026-10-17` |
 | [kacperfr/kacpers-ps5-account-activator](https://github.com/kacperfr/kacpers-ps5-account-activator) | `v2.2.0-14.xx` | Utilities & Tools | All-in-one offline PS5 Account Activator & NP Fake Sign-in payload for firmware 14.00-14.42 (14.23 tested) | `2026-12-28` |
 | [mortyzip/keepawake](https://github.com/mortyzip/keepawake) | `v1.5.0` | Utilities & Tools | - | `2026-10-10` |
-| [quer3q/kraken-mount](https://github.com/quer3q/kraken-mount) | `v0.6.4` | Utilities & Tools | Minimalist PS5/PS4 game mounter and Library manager | `2026-12-27` |
+| [quer3q/kraken-mount](https://github.com/quer3q/kraken-mount) | `v0.6.5` | Utilities & Tools | Minimalist PS5/PS4 game mounter and Library manager | `2026-12-31` |
+| [pharaoh2k/kstuff-ng-p2k](https://github.com/pharaoh2k/kstuff-ng-p2k) | `v1.06-p2k.4` | System & Jailbreak | - | `2026-12-31` |
 | [aydencharles/kylin-core-release](https://github.com/aydencharles/kylin-core-release) | `v2.0.0-community-lite` | Utilities & Tools | kylin-core-release | `2026-10-01` |
 | [lilpez/lpz-framegen](https://github.com/lilpez/lpz-framegen) | `v2.0` | Utilities & Tools | Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling! | `2026-12-16` |
 | [seregonwar/memdbg](https://github.com/seregonwar/memdbg) | `nightly-20261112-g6e31144` | Utilities & Tools | MemDBG is a high-performance memory debugging and inspection suite designed for PlayStation 4 and PlayStati... | `2026-11-13` |
@@ -75,7 +76,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 | [marcelorsdd/openpsapp](https://github.com/marcelorsdd/openpsapp) | `v0.3.6` | Utilities & Tools | PS5 homebrew: trophy and playtime tracker for jailbroken consoles, PlayStation App style, with a Media-tab... | `2026-12-30` |
 | [0xz3n0x/orangehud](https://github.com/0xz3n0x/orangehud) | `v1.2.0` | Utilities & Tools | MangoHud-style in-game performance HUD for jailbroken PlayStation 5 consoles. | `2026-12-07` |
 | [michele-m-media/pizza-hen](https://github.com/michele-m-media/pizza-hen) | `v2.00` | System & Jailbreak | - | `2026-08-25` |
-| [nakashiko/plancia](https://github.com/nakashiko/plancia) | `v0.18` | Utilities & Tools | Your PS5's bridge: space, files, homebrew catalogue, versions and crash diagnostics in one page (homebrew p... | `2026-12-30` |
+| [nakashiko/plancia](https://github.com/nakashiko/plancia) | `v0.21` | Utilities & Tools | Your PS5's bridge: space, files, homebrew catalogue, versions and crash diagnostics in one page (homebrew p... | `2026-12-31` |
 | [ghost1372/playtime](https://github.com/ghost1372/playtime) | `v1.0.0` | Utilities & Tools | A PS5 ELF payload that serves a web page listing every installed game, shows how long each one has been pla... | `2026-10-24` |
 | [plabs5/plinux5-ng](https://github.com/plabs5/plinux5-ng) | `v0.1.0` | Utilities & Tools | PS5 Linux for high FW's (8.xx, 9.xx, 10.xx, 11.xx, 12.xx, 13.xx) | `2026-10-14` |
 | [itsblurf/poords4](https://github.com/itsblurf/poords4) | `v0.3.0` | Utilities & Tools | Use a wireless DualShock 4 in native PS5 games on jailbroken consoles. | `2026-12-20` |
@@ -83,7 +84,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 | [darkatek7/prosperosunshine](https://github.com/darkatek7/prosperosunshine) | `v1.0.0` | Utilities & Tools | Native Sunshine-compatible Moonlight game-stream host for the PS5 | `2026-12-30` |
 | [mounirhero/ps-play](https://github.com/mounirhero/ps-play) | `2.1` | Utilities & Tools | - | `2026-08-15` |
 | [eladharels/ps5-60fps](https://github.com/eladharels/ps5-60fps) | `v1.0.0` | Utilities & Tools | - | `2026-10-16` |
-| [mangoscango/ps5-account-tools](https://github.com/mangoscango/ps5-account-tools) | `v1.3` | Utilities & Tools | - | `2026-12-19` |
+| [mangoscango/ps5-account-tools](https://github.com/mangoscango/ps5-account-tools) | `v1.4` | Utilities & Tools | - | `2026-12-30` |
 | [rodri0x/ps5-airplay](https://github.com/rodri0x/ps5-airplay) | `v0.1.2` | Utilities & Tools | AirPlay screen-mirroring receiver for jailbroken PS5: mirror an iPhone, iPad or Mac to your TV with sound,... | `2026-10-14` |
 | [owendswang/ps5-aria2](https://github.com/owendswang/ps5-aria2) | `v1.37.0-3` | Utilities & Tools | aria2 for PS5 | `2026-10-05` |
 | [consolecenterstudio/ps5-backup-center](https://github.com/consolecenterstudio/ps5-backup-center) | `v3.3.0` | Utilities & Tools | Back up, compare and sync PS5 games, saves, apps and DLC between two PS5s, USB drives, a NAS, and Switch /... | `2026-12-05` |
@@ -129,7 +130,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 | [tojala1998/ps5diag](https://github.com/tojala1998/ps5diag) | `v1.0.1` | Utilities & Tools | Read-only PlayStation 5 hardware diagnostics, live system monitoring, and DxDiag-style reporting for jailbr... | `2026-10-25` |
 | [lazyboy6791/ps5homescreenmanager](https://github.com/lazyboy6791/ps5homescreenmanager) | `v2.5` | Utilities & Tools | It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile... | `2026-12-24` |
 | [atreus04-gg/ps5tailscale](https://github.com/atreus04-gg/ps5tailscale) | `v1.0.3-beta` | Networking & Servers | PS5 instance of tailscale | `2026-10-08` |
-| [chongchonghaoman/psstats](https://github.com/chongchonghaoman/psstats) | `v0.3.3` | Utilities & Tools | PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStatio... | `2026-12-30` |
+| [chongchonghaoman/psstats](https://github.com/chongchonghaoman/psstats) | `v0.3.4` | Utilities & Tools | PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStatio... | `2026-12-31` |
 | [armanate/rdr2-60fps-runtime-patcher](https://github.com/armanate/rdr2-60fps-runtime-patcher) | `v2.0` | Utilities & Tools | Unlocks 60 FPS in Red Dead Redemption 2 (PS4, v1.32) on a jailbroken PS5. | `2026-10-11` |
 | [elripalda/recompstore](https://github.com/elripalda/recompstore) | `v4.0.3` | Utilities & Tools | RecompStore: the free homebrew app store for jailbroken PS5. Installs and updates recompiled game ports, em... | `2026-12-28` |
 | [earthonion/remoteplay_unlock](https://github.com/earthonion/remoteplay_unlock) | `latest-testing` | Utilities & Tools | - | `2026-11-02` |

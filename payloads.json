@@ -1,6 +1,6 @@
 {
   "name": "Filtered PS5 Payloads Atlas",
-  "icons_url": "icons.json?v=58887db5acdb",
+  "icons_url": "icons.json?v=0f5eee237c21",
   "payloads": [
     {
       "id": "007-first-light-ps5",
@@ -453,15 +453,29 @@
       "id": "kraken-mount",
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.5/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "Minimalist PS5/PS4 game mounter and Library manager",
-      "version": "v0.6.4",
+      "version": "v0.6.5",
       "category": "Utilities & Tools",
-      "checksum": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc",
-      "last_update": "2026-12-27T21:34:40+08:00",
+      "checksum": "5584b31e0768d5ce2ff32e262fbc3610058c7a87521a5aadfdcb79f6719f7e98",
+      "last_update": "2026-12-31T02:45:02+08:00",
       "icon_key": "0ccf68732f34bddafac2d2f4dbeb857c58dd5ff37eeb653e4a3323c37067e66f"
+    },
+    {
+      "id": "kstuff-ng-p2k",
+      "name": "kstuff-ng-p2k",
+      "filename": "kstuff-ng-p2k.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff.elf",
+      "source": "https://github.com/pharaoh2k/kstuff-ng-p2k",
+      "author": "pharaoh2k",
+      "description": "",
+      "version": "v1.06-p2k.4",
+      "category": "System & Jailbreak",
+      "checksum": "0e1b1097e49b51db41ab5c0ecfa62b7b36c64f1e89eca4a83be5c038034e3b31",
+      "last_update": "2026-12-31T11:48:14+08:00",
+      "icon_key": "0db430020d06c4a20624ce8cfa20a69660c307f0216827a708805102be367d24"
     },
     {
       "id": "kylin-core",
@@ -632,15 +646,15 @@
     {
       "id": "plancia",
       "name": "plancia",
-      "filename": "plancia_v0.18.elf",
-      "url": "https://github.com/Nakashiko/plancia/releases/download/v0.18/plancia_v0.18.elf",
+      "filename": "plancia_v0.21.elf",
+      "url": "https://github.com/Nakashiko/plancia/releases/download/v0.21/plancia_v0.21.elf",
       "source": "https://github.com/nakashiko/plancia",
       "author": "nakashiko",
       "description": "Your PS5's bridge: space, files, homebrew catalogue, versions and crash diagnostics in one page (homebrew payload)",
-      "version": "v0.18",
+      "version": "v0.21",
       "category": "Utilities & Tools",
-      "checksum": "52a0bd4d773992e7d190385313ce3062297ffc89861cd03f4a1abe8ad23753be",
-      "last_update": "2026-12-30T21:37:26+08:00",
+      "checksum": "04f5d99a9119de20324d04dc8f0109358eb39e07c5e5face98edc5f14d499b9b",
+      "last_update": "2026-12-31T03:22:07+08:00",
       "icon_key": "541a3bc940da0b8678ed6fde238f690c60b8af0d61a9af34bd1e7d7a55bb3591"
     },
     {
@@ -744,15 +758,15 @@
     {
       "id": "ps5-account-tools",
       "name": "ps5-account-tools",
-      "filename": "ps5-account-tools-v1.3.elf",
-      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.3/ps5-account-tools-v1.3.elf",
+      "filename": "ps5-account-tools-v1.4.elf",
+      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.4/ps5-account-tools-v1.4.elf",
       "source": "https://github.com/mangoscango/ps5-account-tools",
       "author": "mangoscango",
       "description": "",
-      "version": "v1.3",
+      "version": "v1.4",
       "category": "Utilities & Tools",
-      "checksum": "1fab0ad19b8cea680935417b35d7263a62979a85dab6b5e8e20fd99ff3d9d91e",
-      "last_update": "2026-12-19T23:20:19+08:00",
+      "checksum": "a0ab0a3d9e091c408dfe646da66bf1886b2aa290cb929f4d09b871e524ebf407",
+      "last_update": "2026-12-30T23:53:54+08:00",
       "icon_key": "42f743c69cb27f4b4b8fa0d11093d2306a7e88bd6861d2de187c818a39b105b3"
     },
     {
@@ -1389,14 +1403,14 @@
       "id": "psstats",
       "name": "psstats",
       "filename": "psstats-connect.elf",
-      "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.3/psstats-connect.elf",
+      "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.3.4/psstats-connect.elf",
       "source": "https://github.com/chongchonghaoman/psstats",
       "author": "chongchonghaoman",
       "description": "PSStats — Sync PS5 playtime, 4-grade trophies & library covers via TV QR pairing to a Light/Dark/PlayStation App themed PWA.",
-      "version": "v0.3.3",
+      "version": "v0.3.4",
       "category": "Utilities & Tools",
-      "checksum": "957b1d4e8c3f9379a6dadc4df633c519ab8c46f59a4501256ef196c475a4f630",
-      "last_update": "2026-12-30T15:18:54+08:00",
+      "checksum": "7cf59143a686e2ff1670615930d8c8b4463aafbdc931b60b25c3c7a4f71c1a55",
+      "last_update": "2026-12-31T02:13:29+08:00",
       "icon_key": "e51aff1ff69a260493ecdbd518fa49e4f7c2605355c2c6b30aff701b42ac3463"
     },
     {
