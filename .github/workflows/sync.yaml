@@ -48,6 +48,6 @@ jobs:
           git add payloads.json icons.json README.md
           # Skip empty commits when generated files are unchanged.
           if ! git diff --staged --quiet; then
-            git commit -m "Update filtered payloads, icons, and README"
+            git commit -m "chore(payloads): sync filtered payloads, icons, and README"
             git push
           fi
