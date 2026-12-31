@@ -1,5 +1,8 @@
 # ps5-payloads-sync
 
+[![ps5-payloads-sync](https://github.com/xuara/ps5-payloads-sync/actions/workflows/sync.yaml/badge.svg?branch=main)](https://github.com/xuara/ps5-payloads-sync/actions/workflows/sync.yaml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Automated, deduplicated custom payload repository feed for **PS5 Payload Manager (`pldmgr`)**.
 
 This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/lucaszhongsj/ps5-payloads-atlas) against the official [`itsPLK/ps5-payloads-mirror`](https://github.com/itsPLK/ps5-payloads-mirror) (`payloads_v2.json`) catalog and publishes only non-duplicate entries to `payloads.json`.
