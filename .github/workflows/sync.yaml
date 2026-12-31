@@ -1,4 +1,4 @@
-# Syncs the deduplicated PS5 payload catalog, companion author-avatar icons,
+# Syncs the deduplicated PS5 payload catalog, pruned companion icons,
 # and README payload table every 6 hours, committing only when files change.
 name: Sync Filtered PS5 Payloads
 

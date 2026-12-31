@@ -1,14 +1,13 @@
 """Build a deduplicated pldmgr payload catalog, icons.json, and README table.
 
-This module fetches the PS5 Payloads Atlas catalog, excludes entries that
-already exist in the official itsPLK/ps5-payloads-mirror v2 catalog, fetches
-GitHub owner avatars for remaining entries as inline data URIs, writes
-``payloads.json`` and ``icons.json`` with deterministic ordering and a
-content-hashed ``icons_url`` query parameter to bust client caches, and updates
-the generated payload list in ``README.md``.
+This module fetches the PS5 Payloads Atlas catalog and its companion
+``icons.json``, excludes entries that already exist in the official
+itsPLK/ps5-payloads-mirror v2 catalog, prunes ``icons.json`` to only the
+keys referenced by remaining payloads, writes ``payloads.json`` and
+``icons.json`` with deterministic ordering and a content-hashed ``icons_url``,
+and updates the generated payload list in ``README.md``.
 """
 
-import base64
 import hashlib
 import json
 import re
@@ -17,6 +16,7 @@ import urllib.error
 import urllib.request
 from collections import Counter
 from pathlib import Path
+from urllib.parse import urljoin
 
 OFFICIAL_URL = "https://itsplk.github.io/ps5-payloads-mirror/payloads_v2.json"
 ATLAS_URL = "https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json"
@@ -31,32 +31,7 @@ PAYLOADS_END = "<!-- PAYLOADS_END -->"
 DESCRIPTION_LIMIT = 110
 USER_AGENT = "ps5-payloads-sync/1.0"
 TIMEOUT_SECONDS = 30
-# pldmgr rejects icon data URIs >= 12,288 characters for WebKit compatibility.
-MAX_ICON_URI_CHARS = 12_288
-GITHUB_OWNER_RE = re.compile(r"github\.com/([^/]+)/", re.IGNORECASE)
-SCHEME = "https"
-ALLOWED_IMAGE_TYPES = {"image/png", "image/jpeg"}
 REPO_KEY_RE = re.compile(r"^https?://([^/]+)/([^/]+)/([^/?#]+)", re.IGNORECASE)
-
-
-def fetch_response(url: str) -> tuple[bytes, str]:
-    """Fetch raw bytes and the parsed MIME content type from a URL.
-
-    Args:
-        url: The HTTP(S) URL to retrieve.
-
-    Returns:
-        A tuple of ``(raw_bytes, content_type)``, where ``content_type`` is
-        the lowercase MIME type parsed from the response headers.
-
-    Raises:
-        urllib.error.URLError: If the request fails or returns an HTTP error.
-        TimeoutError: If the request exceeds ``TIMEOUT_SECONDS``.
-        OSError: If a lower-level socket or network error occurs.
-    """
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=TIMEOUT_SECONDS) as resp:
-        return resp.read(), resp.headers.get_content_type()
 
 
 def fetch_json(url: str) -> dict | list:
@@ -71,10 +46,13 @@ def fetch_json(url: str) -> dict | list:
     Raises:
         urllib.error.URLError: If the request fails or returns an HTTP error.
         TimeoutError: If the request exceeds ``TIMEOUT_SECONDS``.
+        OSError: If a lower-level socket or network error occurs.
         json.JSONDecodeError: If the response body is not valid JSON.
         UnicodeDecodeError: If the response body is not valid UTF-8.
     """
-    raw, _ = fetch_response(url)
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=TIMEOUT_SECONDS) as resp:
+        raw = resp.read()
     return json.loads(raw.decode("utf-8"))
 
 
@@ -92,6 +70,24 @@ def extract_payloads(data: dict | list) -> list[dict]:
         return data
     payloads = data.get("payloads")
     return payloads if isinstance(payloads, list) else []
+
+
+def extract_icons(data: dict | list) -> dict[str, str]:
+    """Extract the icon hash-to-data-URI mapping from a decoded icons file.
+
+    Args:
+        data: A decoded JSON document expected to contain an ``"icons"`` dict.
+
+    Returns:
+        A dictionary mapping SHA-256 icon keys to data URIs, or an empty dict
+        if the structure is invalid.
+    """
+    if not isinstance(data, dict):
+        return {}
+    icons = data.get("icons")
+    if not isinstance(icons, dict):
+        return {}
+    return {k: v for k, v in icons.items() if isinstance(k, str) and isinstance(v, str)}
 
 
 def norm(value: object) -> str:
@@ -120,25 +116,6 @@ def norm_url(value: object) -> str:
     return norm(value).rstrip("/")
 
 
-def github_owner(payload: dict) -> str | None:
-    """Extract the GitHub owner name from a payload's ``source`` or ``url``.
-
-    Args:
-        payload: A payload metadata dictionary.
-
-    Returns:
-        The GitHub username or organization name if matched, otherwise
-        ``None``.
-    """
-    for field in ("source", "url"):
-        val = payload.get(field)
-        if isinstance(val, str):
-            match = GITHUB_OWNER_RE.search(val)
-            if match:
-                return match.group(1)
-    return None
-
-
 def canonical_repo(payload: dict) -> str:
     """Return a normalized ``host/owner/repo`` key for a payload.
 
@@ -163,36 +140,6 @@ def canonical_repo(payload: dict) -> str:
     return ""
 
 
-def fetch_owner_icon_uri(owner: str) -> str | None:
-    """Fetch a GitHub owner avatar as an allowlisted base64 data URI.
-
-    Attempts sizes 64, 48, and 32 pixels in order so the encoded data URI
-    remains strictly below ``MAX_ICON_URI_CHARS``.
-
-    Args:
-        owner: GitHub username or organization whose avatar should be fetched.
-
-    Returns:
-        A ``data:<mime>;base64,...`` URI string if a valid, allowlisted image
-        fits within ``MAX_ICON_URI_CHARS``, otherwise ``None``.
-
-    Raises:
-        urllib.error.URLError: If fetching the avatar fails.
-        TimeoutError: If fetching the avatar times out.
-        OSError: If a lower-level network error occurs.
-    """
-    for size in (64, 48, 32):
-        avatar_url = f"{SCHEME}://github.com/{owner}.png?size={size}"
-        raw, content_type = fetch_response(avatar_url)
-        if content_type not in ALLOWED_IMAGE_TYPES:
-            return None
-        b64 = base64.b64encode(raw).decode("ascii")
-        uri = f"data:{content_type};base64,{b64}"
-        if len(uri) < MAX_ICON_URI_CHARS:
-            return uri
-    return None
-
-
 def load_existing_icons() -> dict[str, str]:
     """Load the previously written ``icons.json`` as a fallback cache.
 
@@ -204,12 +151,41 @@ def load_existing_icons() -> dict[str, str]:
         return {}
     try:
         data = json.loads(ICONS_PATH.read_text(encoding="utf-8"))
-        if isinstance(data, dict):
-            icons = data.get("icons")
-            return icons if isinstance(icons, dict) else {}
-        return {}
+        return extract_icons(data)
     except (json.JSONDecodeError, OSError):
         return {}
+
+
+def fetch_upstream_icons(atlas_data: dict | list) -> dict[str, str]:
+    """Fetch Atlas's companion ``icons.json`` referenced by ``icons_url``.
+
+    Falls back to the local ``icons.json`` if Atlas omits ``icons_url`` or if
+    the fetch fails transiently.
+
+    Args:
+        atlas_data: The decoded Atlas catalog document.
+
+    Returns:
+        A mapping of icon content hashes to data URIs.
+    """
+    icons_url = atlas_data.get("icons_url") if isinstance(atlas_data, dict) else None
+    if not isinstance(icons_url, str) or not icons_url.strip():
+        return load_existing_icons()
+    resolved_url = urljoin(ATLAS_URL, icons_url.strip())
+    try:
+        return extract_icons(fetch_json(resolved_url))
+    except (
+        urllib.error.URLError,
+        TimeoutError,
+        OSError,
+        json.JSONDecodeError,
+        UnicodeDecodeError,
+    ) as exc:
+        print(
+            f"Warning: failed to fetch upstream icons ({exc}); using cached icons",
+            file=sys.stderr,
+        )
+        return load_existing_icons()
 
 
 def _replace_readme_block(content: str, start: str, end: str, body: str) -> str:
@@ -339,13 +315,14 @@ def update_readme(payloads: list[dict]) -> bool:
 
 
 def main() -> None:
-    """Fetch catalogs, deduplicate, attach author icons, and write outputs.
+    """Fetch catalogs and icons, deduplicate, and write outputs.
 
     Exits with status code ``1`` without overwriting existing output files if
     either upstream catalog is empty.
     """
     official_list = extract_payloads(fetch_json(OFFICIAL_URL))
-    atlas_list = extract_payloads(fetch_json(ATLAS_URL))
+    atlas_data = fetch_json(ATLAS_URL)
+    atlas_list = extract_payloads(atlas_data)
 
     # Avoid overwriting the live feed if either upstream returns empty data.
     if not official_list or not atlas_list:
@@ -375,44 +352,34 @@ def main() -> None:
     # Keep deterministic ordering so upstream reordering won't cause churn.
     filtered.sort(key=lambda p: (norm(p.get("name")), norm(p.get("id"))))
 
-    existing_icons = load_existing_icons()
-    owner_to_key: dict[str, str] = {}
-    new_icons: dict[str, str] = {}
+    upstream_icons = fetch_upstream_icons(atlas_data)
+    referenced_keys = {
+        p["icon_key"]
+        for p in filtered
+        if isinstance(p.get("icon_key"), str) and p["icon_key"]
+    }
+    icons_out = {
+        key: upstream_icons[key]
+        for key in sorted(referenced_keys)
+        if key in upstream_icons
+    }
 
+    # Drop dangling icon_key values if an icon is missing from icons_out.
     for payload in filtered:
-        owner = github_owner(payload)
-        if not owner:
-            continue
-        owner_lc = owner.lower()
-        if owner_lc not in owner_to_key:
-            try:
-                uri = fetch_owner_icon_uri(owner)
-                if uri:
-                    # Content-hash key lets multiple payloads share one entry.
-                    key = hashlib.sha256(uri.encode("utf-8")).hexdigest()
-                    owner_to_key[owner_lc] = key
-                    new_icons[key] = uri
-                else:
-                    owner_to_key[owner_lc] = ""
-            except (urllib.error.URLError, TimeoutError, OSError) as exc:
-                print(f"Skipping icon for {owner}: {exc}", file=sys.stderr)
-                owner_to_key[owner_lc] = ""
-        key = owner_to_key[owner_lc]
-        if key:
-            payload["icon_key"] = key
+        key = payload.get("icon_key")
+        if key is not None and key not in icons_out:
+            payload.pop("icon_key", None)
 
-    icons_out = dict(sorted(new_icons.items())) if new_icons else existing_icons
-    icons_payload = {"icons": icons_out}
-    icons_text = json.dumps(icons_payload, indent=2, ensure_ascii=False) + "\n"
+    icons_text = json.dumps({"icons": icons_out}, indent=2, ensure_ascii=False) + "\n"
     ICONS_PATH.write_text(icons_text, encoding="utf-8")
 
     # Hash icons.json to bust pldmgr's 7-day cache only when icons change.
-    icons_version = hashlib.sha256(icons_text.encode("utf-8")).hexdigest()[:12]
-    output = {
-        "name": "Filtered PS5 Payloads Atlas",
-        "icons_url": f"icons.json?v={icons_version}",
-        "payloads": filtered,
-    }
+    output: dict[str, object] = {"name": "Filtered PS5 Payloads Atlas"}
+    if icons_out:
+        icons_version = hashlib.sha256(icons_text.encode("utf-8")).hexdigest()[:12]
+        output["icons_url"] = f"icons.json?v={icons_version}"
+    output["payloads"] = filtered
+
     OUTPUT_PATH.write_text(
         json.dumps(output, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
