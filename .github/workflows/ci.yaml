@@ -1,0 +1,55 @@
+# Runs read-only syntax, unit test, and catalog integrity checks on pushes
+# and pull requests to catch regressions before scheduled sync runs fire.
+name: CI
+
+on:
+  # Run on main pushes touching code, tests, workflows, or generated feeds.
+  push:
+    branches: [main]
+    paths:
+      - "sync.py"
+      - "tests/**"
+      - ".github/workflows/**"
+      - "payloads.json"
+      - "icons.json"
+  # Validate all pull requests targeting main before merging.
+  pull_request:
+    branches: [main]
+
+# Strictly read-only token permissions; CI never writes to the repository.
+permissions:
+  contents: read
+
+# Cancel superseded CI runs on the same branch/PR to avoid wasted minutes.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    # Fail fast if a step stalls unexpectedly.
+    timeout-minutes: 5
+    env:
+      # Ensure Git initializes with SHA-256 object format to match this repo.
+      GIT_DEFAULT_HASH: sha256
+    steps:
+      # v7 supports Node.js 24 and native SHA-256 repositories.
+      - uses: actions/checkout@v7
+
+      # Pin Python 3.14 (matching sync.yaml) instead of floating 3.x.
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+
+      # Compile all Python modules without executing them to catch syntax errors.
+      - name: Syntax check
+        run: python -m py_compile sync.py tests/test_sync.py tests/validate_feeds.py
+
+      # Run pure-stdlib unit tests covering filtering, icons, and README output.
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+
+      # Confirm generated feeds are valid JSON with no dangling icon_key refs.
+      - name: Validate generated JSON feeds
+        run: python tests/validate_feeds.py
