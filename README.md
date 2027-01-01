@@ -23,7 +23,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 ## Payloads
 
 <!-- STATS_START -->
-**137 payloads**: Categories: Utilities & Tools 67, Games 25, Monitoring & Debugging 13, Networking & Servers 13, Files & Saves 9, System & Jailbreak 6, Loaders 4.
+**140 payloads**: Categories: Utilities & Tools 69, Games 26, Monitoring & Debugging 13, Networking & Servers 13, Files & Saves 9, System & Jailbreak 6, Loaders 4.
 <!-- STATS_END -->
 
 <!-- PAYLOADS_START -->
@@ -66,7 +66,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 | [mortyzip/keepawake](https://github.com/mortyzip/keepawake) | `v1.5.0` | Utilities & Tools | - | `2026-10-10` |
 | [quer3q/kraken-mount](https://github.com/quer3q/kraken-mount) | `v0.6.5` | Games | Minimalist PS5/PS4 game mounter and Library manager | `2026-12-31` |
 | [fenix46/kstuff-ng-14.xx](https://github.com/fenix46/kstuff-ng-14.xx) | `v0.2.0` | System & Jailbreak | PS5 14.xx kstuff-ng (history from mja00/kstuff-ng feat/14.00-no-tf) | `2027-01-01` |
-| [pharaoh2k/kstuff-ng-p2k](https://github.com/pharaoh2k/kstuff-ng-p2k) | `v1.06-p2k.4` | System & Jailbreak | - | `2026-12-31` |
+| [pharaoh2k/kstuff-ng-p2k](https://github.com/pharaoh2k/kstuff-ng-p2k) | `v1.06-p2k.5` | System & Jailbreak | - | `2027-01-01` |
 | [aydencharles/kylin-core-release](https://github.com/aydencharles/kylin-core-release) | `v2.0.0-community-lite` | Games | kylin-core-release | `2026-10-01` |
 | [lowbit/leonida-enhanced-edition](https://github.com/lowbit/leonida-enhanced-edition) | `v3.4.0` | Games | GTA VI fixes and quality of life payload for jailbroken PS5. Only tested, working features. | `2026-12-30` |
 | [lilpez/lpz-framegen](https://github.com/lilpez/lpz-framegen) | `v2.0` | Games | Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling! | `2026-12-16` |
@@ -82,8 +82,9 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 | [jamesst20/openleonidamenu](https://github.com/jamesst20/openleonidamenu) | `v0.8.1-menu` | Games | - | `2027-01-01` |
 | [marcelorsdd/openpsapp](https://github.com/marcelorsdd/openpsapp) | `v0.3.6` | Utilities & Tools | PS5 homebrew: trophy and playtime tracker for jailbroken consoles, PlayStation App style, with a Media-tab... | `2026-12-30` |
 | [0xz3n0x/orangehud](https://github.com/0xz3n0x/orangehud) | `v1.2.0` | Monitoring & Debugging | MangoHud-style in-game performance HUD for jailbroken PlayStation 5 consoles. | `2026-12-07` |
+| [newheath/pbz-fg](https://github.com/newheath/pbz-fg) | `v0.4.3` | Utilities & Tools | Frame Generation for Phantom Blade Zero on PS5 (built on ps5-fgng). | `2026-12-31` |
 | [michele-m-media/pizza-hen](https://github.com/michele-m-media/pizza-hen) | `v2.00` | System & Jailbreak | - | `2026-08-25` |
-| [nakashiko/plancia](https://github.com/nakashiko/plancia) | `v0.21` | Utilities & Tools | Your PS5's bridge: space, files, homebrew catalogue, versions and crash diagnostics in one page (homebrew p... | `2026-12-31` |
+| [nakashiko/plancia](https://github.com/nakashiko/plancia) | `v0.22` | Utilities & Tools | Your PS5's bridge: space, files, homebrew catalogue, versions and crash diagnostics in one page (homebrew p... | `2027-01-01` |
 | [ghost1372/playtime](https://github.com/ghost1372/playtime) | `v1.0.0` | Utilities & Tools | A PS5 ELF payload that serves a web page listing every installed game, shows how long each one has been pla... | `2026-10-24` |
 | [plabs5/plinux5-ng](https://github.com/plabs5/plinux5-ng) | `v0.1.0` | Loaders | PS5 Linux for high FW's (8.xx, 9.xx, 10.xx, 11.xx, 12.xx, 13.xx) | `2026-10-14` |
 | [itsblurf/poords4](https://github.com/itsblurf/poords4) | `v0.3.0` | Utilities & Tools | Use a wireless DualShock 4 in native PS5 games on jailbroken consoles. | `2026-12-20` |
@@ -102,6 +103,8 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 | [owendswang/ps5-fan-control](https://github.com/owendswang/ps5-fan-control) | `v0.3` | Utilities & Tools | Small PS5 daemon keeps applying fan temperature threshold. | `2026-08-09` |
 | [swordpdf/ps5-fgng](https://github.com/swordpdf/ps5-fgng) | `v1.0.1` | Games | FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set f... | `2027-01-01` |
 | [juma-sayeh/ps5-file-explorer](https://github.com/juma-sayeh/ps5-file-explorer) | `v0.2.1` | Files & Saves | Browser-based PS5 file explorer payload | `2026-06-19` |
+| [dsancalm/ps5-force-120hz](https://github.com/dsancalm/ps5-force-120hz) | `v2.2.1` | Games | Payload ELF independiente para PS5 (jailbreak) que solo fuerza 120Hz en juegos. Fork reducido de ps-patch-s... | `2026-12-31` |
+| [hadobedo/ps5-freesync-vrr-unlock](https://github.com/hadobedo/ps5-freesync-vrr-unlock) | `v1.3.9` | Utilities & Tools | Unlocks PS5 VRR for FreeSync monitors over HDMI 2.0(b) + VRR on FW 5.00 and older. | `2026-12-26` |
 | [gcoding97/ps5-game-compressor](https://github.com/gcoding97/ps5-game-compressor) | `v1.1.1` | Games | Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games | `2026-10-02` |
 | [theghostonline1/ps5-game-updater](https://github.com/theghostonline1/ps5-game-updater) | `v1.1.2` | Games | Update your installed PS5 games in a few taps, on the console. Finds the newest official update for each ga... | `2026-12-12` |
 | [phynix88/ps5-hass-payload](https://github.com/phynix88/ps5-hass-payload) | `v0.4.2` | Monitoring & Debugging | PS5 payload (jailbroken consoles) that connects the console to Home Assistant: state, apps with covers, lau... | `2026-11-07` |
@@ -119,7 +122,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 | [heydemoura/ps5-memcard](https://github.com/heydemoura/ps5-memcard) | `v0.6.0` | Files & Saves | PS5 payload that mirrors every save to a USB drive under /memcard and imports them into any profile from a... | `2026-12-29` |
 | [eladharels/ps5-netdis](https://github.com/eladharels/ps5-netdis) | `v1.0.0` | Monitoring & Debugging | - | `2026-10-16` |
 | [abcde6543/ps5-ntfs-browser](https://github.com/abcde6543/ps5-ntfs-browser) | `v1.4.0` | Files & Saves | PS5-NTFS-BROWSER | `2026-11-23` |
-| [knutwurst/ps5-patchdl](https://github.com/knutwurst/ps5-patchdl) | `v0.3.21` | Games | Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest up... | `2027-01-01` |
+| [knutwurst/ps5-patchdl](https://github.com/knutwurst/ps5-patchdl) | `v0.3.22` | Games | Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest up... | `2027-01-01` |
 | [itsplk/ps5-payload-manager](https://github.com/itsplk/ps5-payload-manager) | `v0.6.7` | Utilities & Tools | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-12-29` |
 | [corgan2222/ps5-payload-manager](https://github.com/corgan2222/ps5-payload-manager) | `v0.7.8` | Utilities & Tools | A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5. | `2026-12-12` |
 | [gowithme-club/ps5-playtime-tracker](https://github.com/gowithme-club/ps5-playtime-tracker) | `v1.7.0` | Utilities & Tools | PS5 playtime and trophy tracker for jailbroken consoles: hours played and sessions in PS5, PS4 and homebrew... | `2026-12-31` |
@@ -158,7 +161,7 @@ This repository filters [`lucaszhongsj/ps5-payloads-atlas`](https://github.com/l
 | [clippy95/vi.qssr](https://github.com/clippy95/vi.qssr) | `b12` | Games | Quick Spectral Super Resolution for Grand Theft Auto VI on PS5. | `2026-12-31` |
 | [vyouweiyou/vicehud-native](https://github.com/vyouweiyou/vicehud-native) | `v0.14.0` | Games | Offline PS5 native 4K HUD & supplementary subtitles for GTA VI: Police Radio, NPC (bar/overhead), Radio DJ... | `2027-01-01` |
 | [hsgod/vicetuner](https://github.com/hsgod/vicetuner) | `v2.4.4` | Games | Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever be... | `2026-12-27` |
-| [flashierpeak/vimodloader](https://github.com/flashierpeak/vimodloader) | `beta-0.36` | Games | Runs PC mods for GTA VI on PS5, as they are. Beta. | `2026-12-30` |
+| [flashierpeak/vimodloader](https://github.com/flashierpeak/vimodloader) | `beta-0.36.2` | Games | Runs PC mods for GTA VI on PS5, as they are. Beta. | `2027-01-01` |
 | [hsgod/welcomehub](https://github.com/hsgod/welcomehub) | `v2.0.3` | Utilities & Tools | Enable Welcome Hub [10.00-13.60] on jailbroken PS5 [.elf] | `2026-12-16` |
 | [owendswang/wfm-7zip-helper](https://github.com/owendswang/wfm-7zip-helper) | `v26.06-1` | Files & Saves | A separate extraction helper based on 7zip for PS5 Web File Manager. | `2026-12-23` |
 | [epinorr/y2jb-update-blocker](https://github.com/epinorr/y2jb-update-blocker) | `v1.0.2` | Utilities & Tools | A PlayStation 5 payload for blocking YouTube update metadata | `2026-10-18` |
