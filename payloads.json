@@ -1,19 +1,19 @@
 {
   "name": "Filtered PS5 Payloads Atlas",
-  "icons_url": "icons.json?v=83a96a9a7e20",
+  "icons_url": "icons.json?v=d6fc5a572d4e",
   "payloads": [
     {
       "id": "007-first-light-ps5",
       "name": "007-First-Light-PS5",
-      "filename": "bond-server-0.5.0.elf",
-      "url": "https://github.com/theghostonline1/007-First-Light-PS5/releases/download/v0.5.0/bond-server-0.5.0.elf",
+      "filename": "bond-server-0.5.1.elf",
+      "url": "https://github.com/theghostonline1/007-First-Light-PS5/releases/download/v0.5.1/bond-server-0.5.1.elf",
       "source": "https://github.com/theghostonline1/007-first-light-ps5",
       "author": "theghostonline1",
       "description": "007 First Light online on a jailbroken PS5, with the whole backend inside the payload. No PC needed.",
-      "version": "v0.5.0",
+      "version": "v0.5.1",
       "category": "Games",
-      "checksum": "4e7de9e1f796dd1bdf45b7d845722e685519160a4678d0bd79a1b1b7678b2eb8",
-      "last_update": "2027-01-02T12:44:01+08:00",
+      "checksum": "bc2796fee2c7a9bfc2eb622677dbd35cf47a5b9f121e74b1cc54be6b95b2cbbb",
+      "last_update": "2027-01-02T23:59:03+08:00",
       "icon_key": "58df07180d31719a9616f553dcc19e293b463176636c3f69dba0c1b683fe3860"
     },
     {
@@ -46,15 +46,15 @@
     {
       "id": "anyace-ps5",
       "name": "AnyACE-PS5",
-      "filename": "anyace-ps5-0.9.3-beta.elf",
-      "url": "https://github.com/blitzaceking-ux/AnyACE-PS5/releases/download/v0.9.3-beta/AnyACE-PS5-0.9.3-beta.elf",
+      "filename": "anyace-ps5-0.9.4-beta.elf",
+      "url": "https://github.com/blitzaceking-ux/AnyACE-PS5/releases/download/v0.9.4-beta/AnyACE-PS5-0.9.4-beta.elf",
       "source": "https://github.com/blitzaceking-ux/anyace-ps5",
       "author": "blitzaceking-ux",
       "description": "Any controller on a jailbroken PS5: DualShock 4, Xbox, Switch Pro, 8BitDo, 2.4G dongles and any Bluetooth/USB gamepad as virtual DualSense pads (firmware 4.XX to 13.60, tested on 11.60 and 13.60)",
-      "version": "v0.9.3-beta",
+      "version": "v0.9.4-beta",
       "category": "Utilities & Tools",
-      "checksum": "bdfe6133be9bba4d85d5ed4763874fa1a6b7c1982c6f6379919be3e29b6c6207",
-      "last_update": "2026-11-17T08:13:20+08:00",
+      "checksum": "416f02a36ed11a073811d8b198b1cca3f3d69f24323136e0bc175ae35dea44c9",
+      "last_update": "2027-01-02T18:42:29+08:00",
       "icon_key": "57cadc5e59dcdfa04c53055613571469a77f915cd8779e8599ffaa2281127408"
     },
     {
@@ -327,14 +327,14 @@
       "id": "garlic-worker",
       "name": "garlic-worker",
       "filename": "garlic-worker-ps5.elf",
-      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.15/garlic-worker-ps5.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.16/garlic-worker-ps5.elf",
       "source": "https://github.com/earthonion/garlic-worker",
       "author": "earthonion",
       "description": "Help decrypt, encrypt, and resign PS4/PS5 saves",
-      "version": "v1.7.15",
+      "version": "v1.7.16",
       "category": "Files & Saves",
-      "checksum": "a59ec19b23f0812ff7b4b444e3206c2f1f9686ac8fb2766138f49cae4f32887a",
-      "last_update": "2026-12-28T02:17:08+08:00",
+      "checksum": "ec1be8404707f4c145d7930a2469d537ee2249c033377626c19e0e091b5b39f9",
+      "last_update": "2027-01-02T22:09:06+08:00",
       "icon_key": "6da621fc2809b5aaa2e57aa7529c2e9f5319c56e9e5ad8c89c7b574921726e7f"
     },
     {
@@ -397,14 +397,14 @@
       "id": "guardian-ps5",
       "name": "Guardian-PS5",
       "filename": "guardian.elf",
-      "url": "https://github.com/p1c4ss0/Guardian-PS5/releases/download/v2.2.2/Guardian.elf",
+      "url": "https://github.com/p1c4ss0/Guardian-PS5/releases/download/v2.3.2/Guardian.elf",
       "source": "https://github.com/p1c4ss0/guardian-ps5",
       "author": "p1c4ss0",
       "description": "On-console PS5 family dashboard with daily playtime limits, game approvals and optional suspension.",
-      "version": "v2.2.2",
+      "version": "v2.3.2",
       "category": "Utilities & Tools",
-      "checksum": "b1f16e4550ca89a81498062f01ab8b97ca2e8655c312e684cd6e94291b912889",
-      "last_update": "2027-01-01T01:15:16+08:00",
+      "checksum": "618896688941d99318d574cb8f7c54612da012ccf45800f8e656e649d65ae07c",
+      "last_update": "2027-01-02T21:58:52+08:00",
       "icon_key": "764732094cc6563aac9693a842dc907f591e007a78ad85bca4b886d72755e49d"
     },
     {
@@ -629,6 +629,20 @@
       "category": "Utilities & Tools",
       "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
       "last_update": "2026-11-21T19:36:25+08:00"
+    },
+    {
+      "id": "novawall",
+      "name": "NovaWall",
+      "filename": "novawall-v2.1.0.elf",
+      "url": "https://github.com/kkly909/NovaWall/releases/download/v2.1.0/NovaWall-v2.1.0.elf",
+      "source": "https://github.com/kkly909/novawall",
+      "author": "kkly909",
+      "description": "Animated video wallpapers for the PS5 home screen, based on LiveShell.",
+      "version": "v2.1.0",
+      "category": "Utilities & Tools",
+      "checksum": "3da6ed367f20cf028acf74a07c493b099078d5c795bd983af777b8801a9395e8",
+      "last_update": "2027-01-02T07:57:51+08:00",
+      "icon_key": "dfb7df3e0ea3ef71e1e27b2d095ac38fe8a74c7f345ef3d91d4e27697a1442fb"
     },
     {
       "id": "np-fake-signin",
@@ -941,15 +955,15 @@
     {
       "id": "ps5-cleanup",
       "name": "PS5-Cleanup",
-      "filename": "ps5cleanup_v2.0.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/ps5cleanup_v2.0.elf",
+      "filename": "ps5cleanup_v2.1.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.1/ps5cleanup_v2.1.elf",
       "source": "https://github.com/xxbneutzernamexx/ps5-cleanup",
       "author": "xXBneutzerNameXx",
       "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "version": "v2.0",
+      "version": "v2.1",
       "category": "Utilities & Tools",
-      "checksum": "de7a7ba7d8ca40ddbb5da025023ae659acf7b33e5bcc019642bdbd511aa83369",
-      "last_update": "2026-12-31T20:07:11+08:00",
+      "checksum": "d2f6084742af6b66930b38d24dd2e9ce63caf0442ea4f428aae4e068e9c85134",
+      "last_update": "2027-01-03T01:26:41+08:00",
       "icon_key": "b417111d584ac03b693e8e2a20bfff2aa0b01a16ace061505c6b2741cbec44b6"
     },
     {
@@ -1011,15 +1025,15 @@
     {
       "id": "ps5-fgng",
       "name": "ps5-fgng",
-      "filename": "ps5-fg-ng-1.0.1.elf",
-      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
+      "filename": "ps5-fg-ng-1.0.2-lsfg4.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.2/ps5-fg-ng-1.0.2-lsfg4.elf",
       "source": "https://github.com/swordpdf/ps5-fgng",
       "author": "Swordpdf",
       "description": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.",
-      "version": "v1.0.1",
+      "version": "v1.0.2",
       "category": "Games",
-      "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22",
-      "last_update": "2027-01-01T06:06:31+08:00",
+      "checksum": "b249f126dc2ca765aa8518e407410fa9e593c4c1f0fc618804f2d5f981f5316b",
+      "last_update": "2027-01-02T21:30:43+08:00",
       "icon_key": "e4f6d1d88e181125f908130979fec972473ee322ccff7040ab7d97b5f60acfdd"
     },
     {
@@ -1040,14 +1054,14 @@
       "id": "ps5-force-120hz",
       "name": "ps5-force-120hz",
       "filename": "120hz-force.elf",
-      "url": "https://github.com/dsancalm/ps5-force-120hz/releases/download/v2.2.1/120hz-force.elf",
+      "url": "https://github.com/dsancalm/ps5-force-120hz/releases/download/v2.2.2/120hz-force.elf",
       "source": "https://github.com/dsancalm/ps5-force-120hz",
       "author": "dsancalm",
       "description": "Payload ELF independiente para PS5 (jailbreak) que solo fuerza 120Hz en juegos. Fork reducido de ps-patch-system (Apache-2.0).",
-      "version": "v2.2.1",
+      "version": "v2.2.2",
       "category": "Games",
-      "checksum": "afaf6a814bb2a2c352ebf88af2064c559a64d5b2a16c4ff3fe5db4381c77d37f",
-      "last_update": "2026-12-31T15:24:56+08:00",
+      "checksum": "538f045f629471c08f4c7c187212d8b4d2322b5da9375f5682f92a7d5250a470",
+      "last_update": "2027-01-02T17:15:03+08:00",
       "icon_key": "f22ad9daccaceec6f0e3e113ad4c58f3d7d0b1ac7c7ba1786cacea58e4487643"
     },
     {
@@ -1067,15 +1081,15 @@
     {
       "id": "ps5-fullscreen-enabler",
       "name": "ps5-fullscreen-enabler",
-      "filename": "resident-fullscreen-v0.1.4.elf",
-      "url": "https://github.com/RDX-Sci01/ps5-fullscreen-enabler/releases/download/v0.1.4/resident-fullscreen-v0.1.4.elf",
+      "filename": "resident-fullscreen-v0.1.5.elf",
+      "url": "https://github.com/RDX-Sci01/ps5-fullscreen-enabler/releases/download/v0.1.5/resident-fullscreen-v0.1.5.elf",
       "source": "https://github.com/rdx-sci01/ps5-fullscreen-enabler",
       "author": "rdx-sci01",
       "description": "Make PS5 web browser opens in fullscreen mode.",
-      "version": "v0.1.4",
+      "version": "v0.1.5",
       "category": "Utilities & Tools",
-      "checksum": "cc910f379a29226d7eb97247bc2625d4feca6972f9cc4b9e4c392e8fe5bc3858",
-      "last_update": "2027-01-02T12:00:10+08:00",
+      "checksum": "2d179ab3e81db960ff344c0714176ca90d5efa8891a4464bc6cb781bbbdc536b",
+      "last_update": "2027-01-03T02:10:37+08:00",
       "icon_key": "8e5820f804f933563400bcfd96db060d9a27f42fafc7d2eb2bff066da0b20c9a"
     },
     {
@@ -1426,7 +1440,7 @@
       "category": "Utilities & Tools",
       "checksum": "c53e50432af235c8fd55d45d5ec7052d68867748881302fbf30243d3a40f94e7",
       "last_update": "2026-12-30T10:13:52+08:00",
-      "icon_key": "81ab5e68566b88bba33129b1fb25b01b3c96f2ab24cfb397844f85afec99bbb3"
+      "icon_key": "8e8408185f09d07b417616b211616aea78612517801ad7f2bac959cdca2e0d5b"
     },
     {
       "id": "ps5-suite",
@@ -1656,14 +1670,14 @@
       "id": "ps5homescreenmanager",
       "name": "PS5HomeScreenManager",
       "filename": "homescreenmanager.elf",
-      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.5/HomeScreenManager.elf",
+      "url": "https://github.com/lazyboy6791/PS5HomeScreenManager/releases/download/v2.6/HomeScreenManager.elf",
       "source": "https://github.com/lazyboy6791/ps5homescreenmanager",
       "author": "lazyboy6791",
       "description": "It only does everything on your PS5 home screen. Create Folders; Custom Fonts, Themes, Music, Avatars, Tile Icons, Still & Live Wallpapers; Rearrange, Rename & Hide any Tile and much more...",
-      "version": "v2.5",
+      "version": "v2.6",
       "category": "Utilities & Tools",
-      "checksum": "d181ee545d858c277e49df56b4fc52fd3e9b7b2f9efafc034c6453292b10fc54",
-      "last_update": "2026-12-24T18:09:46+08:00",
+      "checksum": "ccaae84900e9bee092530df7345e460b5d6e644a5482877a45ad7d0d0d142eb6",
+      "last_update": "2027-01-02T17:15:10+08:00",
       "icon_key": "690d305f31a8797597df5086a70f04f436ef56350bf5ea3a16381359ab8ec609"
     },
     {
@@ -1693,6 +1707,20 @@
       "checksum": "4437e587077a9cd6bd3b8332740004109a4388da3760bb03a4801d0aa088712d",
       "last_update": "2027-01-02T11:49:22+08:00",
       "icon_key": "234644890da450157b216faff3b2ea83c5f50fdfd91dced83ad74260584e936b"
+    },
+    {
+      "id": "qremotelan",
+      "name": "qRemoteLan",
+      "filename": "qremotelan.elf",
+      "url": "https://github.com/hydraxis0/qRemoteLan/releases/download/v0.3.3b/qremotelan.elf",
+      "source": "https://github.com/hydraxis0/qremotelan",
+      "author": "hydraxis0",
+      "description": "Native LAN DWC Remote Play bridge between a rooted PlayStation Portal and a homebrew PS5 — no PSN required",
+      "version": "v0.3.3b",
+      "category": "Networking & Servers",
+      "checksum": "b74dcd4053be25792cd039623582a3f078ac9ccdf9db667b0a30a561b8297e80",
+      "last_update": "2027-01-03T02:04:51+08:00",
+      "icon_key": "5c6ed1215a5fe2d1d4c9a5aba419841b183eec04add0d18a4eab57c1425ea325"
     },
     {
       "id": "rdr2-60fps-ps5-runtime-patcher",
@@ -1725,15 +1753,15 @@
     {
       "id": "remoteplay_unlock",
       "name": "remoteplay_unlock",
-      "filename": "remoteplay_unlock_offsets.elf",
-      "url": "https://github.com/earthonion/remoteplay_unlock/releases/download/latest-testing/remoteplay_unlock_offsets.elf",
+      "filename": "remoteplay_unlock.elf",
+      "url": "https://github.com/earthonion/remoteplay_unlock/releases/download/latest/remoteplay_unlock.elf",
       "source": "https://github.com/earthonion/remoteplay_unlock",
       "author": "earthonion",
       "description": "",
-      "version": "latest-testing",
+      "version": "latest",
       "category": "Networking & Servers",
-      "checksum": "007c5a67d23483477bdc4eaaae831155cb21a3c2928cada9a9d6980530399c6f",
-      "last_update": "2026-11-02T04:20:26+08:00",
+      "checksum": "78084756a0337a4dc459ada41108bfaea0b967aca74118339fcf1a99a5d67b6a",
+      "last_update": "2027-01-03T00:14:43+08:00",
       "icon_key": "6da621fc2809b5aaa2e57aa7529c2e9f5319c56e9e5ad8c89c7b574921726e7f"
     },
     {
@@ -1824,14 +1852,14 @@
       "id": "vi.qssr",
       "name": "VI.QSSR",
       "filename": "vi.qssr.elf",
-      "url": "https://github.com/Clippy95/VI.QSSR/releases/download/b12/VI.QSSR.elf",
+      "url": "https://github.com/Clippy95/VI.QSSR/releases/download/b17/VI.QSSR.elf",
       "source": "https://github.com/clippy95/vi.qssr",
       "author": "Clippy95",
       "description": "Quick Spectral Super Resolution for Grand Theft Auto VI on PS5.",
-      "version": "b12",
+      "version": "b17",
       "category": "Games",
-      "checksum": "fbcb1f8e3ba0e25fd12bd87abbd3c33448cd9248eaf557f1b90c16eefe58962c",
-      "last_update": "2026-12-31T15:33:01+08:00",
+      "checksum": "6e4e00cf3d4abd8570e37c90afd3defb059380d1b3723978e9f4e88c45a94141",
+      "last_update": "2027-01-02T16:44:08+08:00",
       "icon_key": "6f68562ee2307b671e34b1d7ae4e7a54c62b72e85cffbe9ad0499ca6c552c6de"
     },
     {
@@ -1959,6 +1987,20 @@
       "checksum": "c901c58d0c9e8e3e403ce3439af546969589b1afb9e26a7dd0f351ec6a026064",
       "last_update": "2026-12-27T23:21:15+08:00",
       "icon_key": "baff36e3c9d62654dfe9268d42a62f563f25c2b8414e4897ca28ac45d0aa0e7f"
+    },
+    {
+      "id": "zhithemes",
+      "name": "ZhiThemes",
+      "filename": "zhithemes.elf",
+      "url": "https://github.com/itsRealZhi/ZhiThemes/releases/download/v0.1.1-alpha/ZhiThemes.elf",
+      "source": "https://github.com/itsrealzhi/zhithemes",
+      "author": "itsRealZhi",
+      "description": "REAL PS5 Themes",
+      "version": "v0.1.1-alpha",
+      "category": "Utilities & Tools",
+      "checksum": "9b10d1cd2e5f2dcdce482790fa3e9bdd0fcd7797ca6550683439db64c61209c1",
+      "last_update": "2026-11-23T21:22:11+08:00",
+      "icon_key": "ed623ec1f3470d86802c0f65b8031971a119d0258467c113ccd7a32d6d3c7c27"
     },
     {
       "id": "zsshd",
