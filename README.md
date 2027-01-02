@@ -1,5 +1,6 @@
 # ps5-payloads-sync
 
+[![CI](https://github.com/xuara/ps5-payloads-sync/actions/workflows/ci.yaml/badge.svg?branch=main)](https://github.com/xuara/ps5-payloads-sync/actions/workflows/ci.yaml)
 [![ps5-payloads-sync](https://github.com/xuara/ps5-payloads-sync/actions/workflows/sync.yaml/badge.svg?branch=main)](https://github.com/xuara/ps5-payloads-sync/actions/workflows/sync.yaml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
