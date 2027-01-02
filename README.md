@@ -180,7 +180,7 @@ A scheduled GitHub Actions workflow (`.github/workflows/sync.yaml`) runs `sync.p
 
 1. **Fetch both catalogs** (stdlib-only, no third-party Python dependencies):
    - Official (excluded): `https://itsplk.github.io/ps5-payloads-mirror/payloads_v2.json`
-   - Atlas (filtered): `https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json`
+   - Atlas (filtered): `https://raw.githubusercontent.com/lucaszhongsj/ps5-payloads-atlas/main/payloads.json`
 2. **Deduplicate entries** from Atlas if any of the following match an entry in the official catalog (case-insensitive, trimmed):
    - `id`
    - `source` URL (trailing slashes removed)

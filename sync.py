@@ -19,7 +19,7 @@ from pathlib import Path
 from urllib.parse import urljoin
 
 OFFICIAL_URL = "https://itsplk.github.io/ps5-payloads-mirror/payloads_v2.json"
-ATLAS_URL = "https://lucaszhongsj.github.io/ps5-payloads-atlas/payloads.json"
+ATLAS_URL = "https://raw.githubusercontent.com/lucaszhongsj/ps5-payloads-atlas/main/payloads.json"
 
 OUTPUT_PATH = Path("payloads.json")
 ICONS_PATH = Path("icons.json")
