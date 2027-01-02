@@ -41,6 +41,10 @@ jobs:
       - name: Generate payloads.json, icons.json, and README.md
         run: python sync.py
 
+      # Verify generated feeds before committing them to main.
+      - name: Validate generated JSON feeds
+        run: python tests/validate_feeds.py
+
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
